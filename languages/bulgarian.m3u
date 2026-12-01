@@ -1,5 +1,5 @@
 #EXTM3U
-# Working Bulgarian channels, updated 2026-11-30 11:57 UTC
+# Working Bulgarian channels, updated 2026-12-01 00:35 UTC
 #EXTINF:-1 tvg-id="78TV.bg@SD" x-categories="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Seven-Eight-TV.png/960px-Seven-Eight-TV.png" x-category="Entertainment" tvg-language="Bulgarian" group-title="Bulgarian",7/8 TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0cn
@@ -46,6 +46,8 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="Diema.bg@SD" x-categories="Movies" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",Diema
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a045
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/NFsWTVp.png" x-category="Sports" tvg-language="Bulgarian" group-title="Bulgarian" height="1080",Diema Sport (1080p)
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg@SD" x-categories="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" x-category="Entertainment" tvg-language="Bulgarian" group-title="Bulgarian",Discovery Channel
 http://213.91.179.28:8000/play/a044
 #EXTINF:-1 tvg-id="DisneyChannel.bg@SD" x-categories="Kids" tvg-logo="https://i.imgur.com/UxrAiAe.png" x-category="Kids" tvg-language="Bulgarian" group-title="Bulgarian",Disney Channel
