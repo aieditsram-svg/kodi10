@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 16:33 UTC",
-  "fingerprint": "b706ce1f9c059ec67e7edbd5590d4e27",
+  "updated_at": "2026-12-05 22:48 UTC",
+  "fingerprint": "881cea5c70e9dc1fbb23d63569725a40",
   "total": 5004,
-  "working": 3672,
-  "in_grace_period": 82,
-  "dead": 1332,
-  "hd_channels": 1851,
+  "working": 3673,
+  "in_grace_period": 88,
+  "dead": 1331,
+  "hd_channels": 1850,
   "languages": {
     "Afrikaans": {
       "total": 2,
@@ -90,7 +90,7 @@
     "English": {
       "total": 759,
       "working": 588,
-      "hd": 332
+      "hd": 330
     },
     "Estonian": {
       "total": 4,
@@ -104,18 +104,18 @@
     },
     "French": {
       "total": 130,
-      "working": 92,
-      "hd": 64
+      "working": 91,
+      "hd": 63
     },
     "German": {
       "total": 71,
-      "working": 48,
+      "working": 45,
       "hd": 25
     },
     "Greek": {
       "total": 23,
       "working": 20,
-      "hd": 15
+      "hd": 16
     },
     "Gujarati": {
       "total": 48,
@@ -130,7 +130,7 @@
     "Hindi": {
       "total": 720,
       "working": 638,
-      "hd": 238
+      "hd": 237
     },
     "Hungarian": {
       "total": 58,
@@ -219,8 +219,8 @@
     },
     "Other": {
       "total": 249,
-      "working": 146,
-      "hd": 83
+      "working": 148,
+      "hd": 85
     },
     "Persian": {
       "total": 19,
@@ -234,8 +234,8 @@
     },
     "Portuguese": {
       "total": 141,
-      "working": 78,
-      "hd": 45
+      "working": 77,
+      "hd": 46
     },
     "Punjabi": {
       "total": 164,
@@ -244,12 +244,12 @@
     },
     "Romanian": {
       "total": 127,
-      "working": 104,
+      "working": 108,
       "hd": 32
     },
     "Russian": {
       "total": 442,
-      "working": 168,
+      "working": 169,
       "hd": 84
     },
     "Santali": {
@@ -331,7 +331,7 @@
   "categories": {
     "Anime & Animation": {
       "total": 151,
-      "working": 100
+      "working": 99
     },
     "Auto": {
       "total": 3,
@@ -355,7 +355,7 @@
     },
     "Cricket": {
       "total": 23,
-      "working": 14
+      "working": 15
     },
     "Culture": {
       "total": 37,
@@ -403,11 +403,11 @@
     },
     "Movies": {
       "total": 648,
-      "working": 416
+      "working": 415
     },
     "Music": {
       "total": 880,
-      "working": 660
+      "working": 657
     },
     "News": {
       "total": 790,
@@ -435,7 +435,7 @@
     },
     "Sports": {
       "total": 601,
-      "working": 335
+      "working": 340
     },
     "Travel": {
       "total": 7,
@@ -1109,6 +1109,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
       "reason": "TimeoutError"
@@ -1579,16 +1584,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "KN Music TV (1080p)",
-      "url": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "KN Music TV",
-      "url": "https://cdn4.yayin.com.tr/kntv/video.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Ananda TV (480p)",
       "url": "http://103.99.249.139/anandatv/index.m3u8",
       "reason": "URLError"
@@ -1624,11 +1619,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "T Sports (720p)",
-      "url": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8",
-      "reason": "HTTP 502"
-    },
-    {
       "name": "Belarus-5 HD (1080p)",
       "url": "http://178.124.179.122:8080/BT5/index.m3u8",
       "reason": "HTTP 400"
@@ -1652,6 +1642,11 @@
       "name": "Joe FM (720p) [Not 24/7]",
       "url": "https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "La Une (1080p)",
+      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "MNM (720p)",
@@ -1942,11 +1937,6 @@
       "name": "My TV (576p)",
       "url": "https://live.happywatch99.com/mytvhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "TR24 (720p)",
-      "url": "https://stream.it-innov.com/tr24/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Afghan Nobel Movies (720p)",
@@ -2454,6 +2444,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Radio Fantástica 98.9 FM (1080p)",
+      "url": "http://190.107.232.9:8082/livestream/stream.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "NogoumFMTV (672p) [Not 24/7]",
       "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
       "reason": "HTTP 403"
@@ -2615,6 +2610,11 @@
     },
     {
       "name": "Mezzo Live",
+      "url": "http://45.84.187.172:3001/udp/239.10.10.76:5000",
+      "reason": "URLError"
+    },
+    {
+      "name": "Mezzo Live",
       "url": "https://test.946985.filegear-sg.me/proxy/749755700e4ed9c6",
       "reason": "URLError"
     },
@@ -2641,6 +2641,11 @@
     {
       "name": "W9 (720p)",
       "url": "https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd720.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Adria Music Television",
+      "url": "https://adriaapp.b-cdn.net/1080p/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -2681,6 +2686,11 @@
     {
       "name": "Nicktoons",
       "url": "http://94.130.48.67:8042/stream/112/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "One Adria",
+      "url": "https://oneadriaapp.b-cdn.net/1080p/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -2761,6 +2771,11 @@
     {
       "name": "Totovision",
       "url": "https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "IBM Soul TV (1080p)",
+      "url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -3126,12 +3141,12 @@
     {
       "name": "Sportitalia (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sportitaliahd.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Motori (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sportitalia Solocalcio (1080p)",
@@ -3141,7 +3156,7 @@
     {
       "name": "Sportitalia Solocalcio (720p) [Geo-blocked]",
       "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:sisolocalcio.smil/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "SuperTennis",
@@ -3376,7 +3391,7 @@
     {
       "name": "bitMe (576p)",
       "url": "http://200.229.147.210:9999/play/a01y/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "bitMe Latin America (1080p)",
@@ -3386,7 +3401,7 @@
     {
       "name": "Capital 21 (1080p) [Not 24/7]",
       "url": "https://video.cdmx.gob.mx/redes/stream.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "CineLatino (720p)",
@@ -3431,7 +3446,7 @@
     {
       "name": "Golden Premier (1080p)",
       "url": "http://200.229.147.210:9999/play/a00k/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Golden Premier 2 (1080p)",
@@ -3441,7 +3456,7 @@
     {
       "name": "Golden Premier 2 (1080p)",
       "url": "http://200.229.147.210:9999/play/a00l/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "URLError"
     },
     {
       "name": "Sky Sports 1 (1080p)",
@@ -3916,7 +3931,7 @@
     {
       "name": "Neo TV (720p)",
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Prattel TV (720p)",
@@ -3936,7 +3951,7 @@
     {
       "name": "Riku TV (1080p)",
       "url": "https://amixtv.com:8081/rikutv/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "BadStatusLine"
     },
     {
       "name": "Riku TV (720p)",
@@ -4134,11 +4149,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Prima PPV 3 (576p)",
-      "url": "https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8",
-      "reason": "HTTP 429"
-    },
-    {
       "name": "Prima Sport 1 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm",
       "reason": "HTTP 403"
@@ -4152,21 +4162,6 @@
       "name": "Prima Sport 3 HD",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Prima Sport 4 HD",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm",
-      "reason": "HTTP 429"
-    },
-    {
-      "name": "Prima Sport 5 HD",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm",
-      "reason": "HTTP 429"
-    },
-    {
-      "name": "Prima Sport PPV 1",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm-got.htm",
-      "reason": "HTTP 429"
     },
     {
       "name": "Prima Sport PPV 2",
@@ -5444,11 +5439,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Шансон ТВ (512p) [Geo-blocked]",
-      "url": "http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "MBC Loud",
       "url": "https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8",
       "reason": "HTTP 403"
@@ -5606,6 +5596,11 @@
     {
       "name": "Arena Sport 1 Premium",
       "url": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vhWLdkJ_3C0RZgs4W19uhl8S3kU0l__4SxERjFMDgcT6",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Folx Slovenija",
+      "url": "https://folxsloapp.b-cdn.net/1080p/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -6404,6 +6399,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Cartoon Network Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+      "reason": "not a valid HLS manifest"
+    },
+    {
       "name": "Cartoon Network Latin America North Atlantic (1080p)",
       "url": "http://45.173.12.70:8000/play/a0fj",
       "reason": "URLError"
@@ -6462,11 +6462,6 @@
       "name": "Disney Junior (480p)",
       "url": "http://tvsen7.aynascope.net/disneyjr/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Disney Junior (720p) [Not 24/7]",
-      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
-      "reason": "HTTP 503"
     },
     {
       "name": "DreamWorks Channel Asia (1080p)",
