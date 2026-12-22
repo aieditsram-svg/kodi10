@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 01:38 UTC",
-  "fingerprint": "30697b38b349c01d093389b245d4dcc5",
+  "updated_at": "2026-12-22 07:56 UTC",
+  "fingerprint": "dd446c956196b010f89375789d93470e",
   "total": 5007,
-  "working": 3754,
-  "in_grace_period": 119,
-  "dead": 1253,
-  "hd_channels": 1941,
+  "working": 3697,
+  "in_grace_period": 75,
+  "dead": 1310,
+  "hd_channels": 1925,
   "languages": {
     "Afrikaans": {
       "total": 2,
@@ -19,8 +19,8 @@
     },
     "Arabic": {
       "total": 152,
-      "working": 84,
-      "hd": 67
+      "working": 83,
+      "hd": 66
     },
     "Assamese": {
       "total": 44,
@@ -35,7 +35,7 @@
     "Bengali": {
       "total": 109,
       "working": 84,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 33,
@@ -84,13 +84,13 @@
     },
     "Dutch": {
       "total": 63,
-      "working": 37,
-      "hd": 29
+      "working": 36,
+      "hd": 28
     },
     "English": {
       "total": 790,
-      "working": 650,
-      "hd": 387
+      "working": 636,
+      "hd": 380
     },
     "Estonian": {
       "total": 3,
@@ -104,7 +104,7 @@
     },
     "French": {
       "total": 151,
-      "working": 116,
+      "working": 115,
       "hd": 85
     },
     "German": {
@@ -115,7 +115,7 @@
     "Greek": {
       "total": 23,
       "working": 19,
-      "hd": 14
+      "hd": 15
     },
     "Gujarati": {
       "total": 47,
@@ -130,7 +130,7 @@
     "Hindi": {
       "total": 721,
       "working": 624,
-      "hd": 236
+      "hd": 237
     },
     "Hungarian": {
       "total": 54,
@@ -194,8 +194,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 127,
-      "hd": 54
+      "working": 125,
+      "hd": 53
     },
     "Marathi": {
       "total": 44,
@@ -229,23 +229,23 @@
     },
     "Polish": {
       "total": 38,
-      "working": 25,
+      "working": 26,
       "hd": 16
     },
     "Portuguese": {
       "total": 160,
-      "working": 75,
-      "hd": 44
+      "working": 73,
+      "hd": 45
     },
     "Punjabi": {
       "total": 163,
-      "working": 148,
+      "working": 149,
       "hd": 55
     },
     "Romanian": {
       "total": 116,
-      "working": 107,
-      "hd": 38
+      "working": 101,
+      "hd": 33
     },
     "Russian": {
       "total": 296,
@@ -279,8 +279,8 @@
     },
     "Spanish": {
       "total": 822,
-      "working": 633,
-      "hd": 409
+      "working": 592,
+      "hd": 403
     },
     "Swahili": {
       "total": 3,
@@ -325,13 +325,13 @@
     "Vietnamese": {
       "total": 45,
       "working": 42,
-      "hd": 33
+      "hd": 32
     }
   },
   "categories": {
     "Anime & Animation": {
       "total": 152,
-      "working": 105
+      "working": 100
     },
     "Auto": {
       "total": 3,
@@ -347,7 +347,7 @@
     },
     "Comedy": {
       "total": 64,
-      "working": 50
+      "working": 47
     },
     "Cooking": {
       "total": 6,
@@ -359,7 +359,7 @@
     },
     "Culture": {
       "total": 38,
-      "working": 30
+      "working": 29
     },
     "Devotional": {
       "total": 284,
@@ -375,7 +375,7 @@
     },
     "Entertainment": {
       "total": 979,
-      "working": 722
+      "working": 706
     },
     "Family": {
       "total": 16,
@@ -391,7 +391,7 @@
     },
     "Kids": {
       "total": 459,
-      "working": 308
+      "working": 300
     },
     "Legislative": {
       "total": 7,
@@ -403,15 +403,15 @@
     },
     "Movies": {
       "total": 658,
-      "working": 461
+      "working": 445
     },
     "Music": {
       "total": 847,
-      "working": 654
+      "working": 651
     },
     "News": {
       "total": 793,
-      "working": 701
+      "working": 699
     },
     "Outdoor": {
       "total": 18,
@@ -435,11 +435,11 @@
     },
     "Shows & Series": {
       "total": 156,
-      "working": 111
+      "working": 105
     },
     "Sports": {
       "total": 617,
-      "working": 348
+      "working": 341
     },
     "Travel": {
       "total": 6,
@@ -521,6 +521,11 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -1175,7 +1180,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1413,6 +1418,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -1445,11 +1455,6 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1638,6 +1643,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Canal Pulpo TV",
+      "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Disney Channel Latin America (1080p)",
       "url": "https://barinaslive1.boldmss.com/DISNEY/DISNEY.isml/DISNEY.m3u8",
       "reason": "HTTP 403"
@@ -1680,6 +1690,21 @@
     {
       "name": "TyC Sports",
       "url": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Disney Channel Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Disney Jr. Latin America South (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Film & Arts (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1810,7 +1835,7 @@
     {
       "name": "Rupashi Bangla TV (720p)",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "T Sports (1080p)",
@@ -2523,6 +2548,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Rumba TV (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/rumbatv/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Canal 3 KMK TV (720p)",
       "url": "https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8",
       "reason": "URLError"
@@ -2628,14 +2658,29 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "ColimdoT TV (720p)",
+      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Hits 360 TV (720p) [Not 24/7]",
       "url": "http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8",
       "reason": "URLError"
     },
     {
-      "name": "TV Éxitos (720p)",
-      "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
+      "name": "Tour Spot TV (1280p) [Not 24/7]",
+      "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Colimdo TV (1080p)",
+      "url": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "MakroDigital Television (1080p)",
+      "url": "http://205.235.6.29:8000/play/a0wp/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Vos y TV (720p) [Not 24/7]",
@@ -2651,6 +2696,11 @@
       "name": "Mix Hollywood (1080p)",
       "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "NogoumFMTV (672p) [Not 24/7]",
+      "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Rotana Cinema Egypt (1080p) [Geo-blocked]",
@@ -2795,7 +2845,7 @@
     {
       "name": "M6 International",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778",
-      "reason": "returned HTML page"
+      "reason": "TimeoutError"
     },
     {
       "name": "Adria Music Television",
@@ -3070,7 +3120,7 @@
     {
       "name": "Zuglo TV (360p)",
       "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8",
-      "reason": "TimeoutError"
+      "reason": "empty HLS manifest"
     },
     {
       "name": "Biznet Kids (1080p)",
@@ -3533,6 +3583,11 @@
       "reason": "URLError"
     },
     {
+      "name": "KTV Sport (1080p)",
+      "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Marina TV (1080p)",
       "url": "https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8",
       "reason": "URLError"
@@ -3728,6 +3783,21 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Distrito Comedia (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "TeleHit (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/telehit/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "De Pelicula Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/depelicula/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Noroc TV (576p) [Not 24/7]",
       "url": "https://live.noroc.tv/noroc/noroc.m3u8",
       "reason": "TimeoutError"
@@ -3836,6 +3906,11 @@
       "name": "Salto Brasa Music (1080p)",
       "url": "https://salto-streams.nl/hls/sotv1.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "SBS6 Classics (1080p) [Geo-blocked]",
+      "url": "https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "ZFM Zoetermeer (720p)",
@@ -4085,7 +4160,7 @@
     {
       "name": "Alt Media TV",
       "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Dismar Radio TV (720p)",
@@ -4103,11 +4178,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "HEi Now (1080p)",
-      "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MiTV (720p)",
       "url": "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8",
       "reason": "HTTP 404"
@@ -4115,16 +4185,11 @@
     {
       "name": "Nande Portetepe TV",
       "url": "https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Popu TV (1080p)",
       "url": "http://190.108.83.69:8000/play/a070/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Popu TV (1080p)",
-      "url": "https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion",
       "reason": "HTTP 404"
     },
     {
@@ -4168,6 +4233,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Karibena (720p)",
+      "url": "http://187.102.210.46/KARIBENA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Karibena",
       "url": "http://201.77.61.226:8000/play/a0qd/index.m3u8",
       "reason": "URLError"
@@ -4195,7 +4265,7 @@
     {
       "name": "Neo TV (720p)",
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "name": "Prattel TV (720p)",
@@ -4240,7 +4310,7 @@
     {
       "name": "Disney Junior (576p)",
       "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Eurosport 1 Polska (1080p)",
@@ -4276,11 +4346,6 @@
       "name": "Paramount Network (1080p)",
       "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "TVP Sport (1080p)",
-      "url": "https://tvpi.bartek.lol/tvpsport.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "AXN (1080p)",
@@ -4618,9 +4683,39 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Smart Radio (576p)",
+      "url": "https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8",
+      "reason": "not a valid HLS manifest"
+    },
+    {
       "name": "Super TV (1080i) [Not 24/7]",
       "url": "https://live.supertv.ro/live/supertv/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Digi Sport 2 (1080i)",
+      "url": "http://92.83.151.161:8808/play/a046/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Digi Sport 3 HD (1080i)",
+      "url": "http://92.83.151.161:8808/play/a048/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Digi Sport 4 (1080i)",
+      "url": "http://92.83.151.161:8808/play/a04d/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Diva (1080i)",
+      "url": "http://92.83.151.161:8808/play/a052/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Digi Sport 1 HD (1080p)",
+      "url": "http://92.83.151.161:8808/play/a041/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "NHL AntenaPlay (576p) [Not 24/7]",
@@ -5278,11 +5373,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Jeddah Radio (1080p)",
-      "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MBC Loud",
       "url": "https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8",
       "reason": "HTTP 403"
@@ -5498,11 +5588,6 @@
       "reason": "not a valid HLS manifest"
     },
     {
-      "name": "Cadena Elite Granada (720p) [Not 24/7]",
-      "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Clan Internacional (1080p)",
       "url": "http://168.228.44.241:9999/play/a04j/index.m3u8",
       "reason": "URLError"
@@ -5518,6 +5603,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "POP World TV (720p)",
+      "url": "https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Real Madrid TV (1080p)",
       "url": "http://90.163.85.113:8093/stream/26/index.m3u8",
       "reason": "HTTP 404"
@@ -5530,6 +5620,26 @@
     {
       "name": "SX3 (1080p) [Geo-blocked]",
       "url": "https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "XPTV1 (720p)",
+      "url": "https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "XPTV2 (720p)",
+      "url": "https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "XPTV US (720p)",
+      "url": "https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "AXN CEE Romania HD (1080i)",
+      "url": "http://92.83.151.161:8808/play/a049/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -5701,6 +5811,11 @@
       "name": "Maya Channel",
       "url": "http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u8",
       "reason": "UnicodeEncodeError"
+    },
+    {
+      "name": "NW Magazine (576p)",
+      "url": "https://hls.newworldtv.com/nw-magazine/video/live.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Disney Jr. (1080p) [Geo-blocked]",
@@ -5938,6 +6053,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "BabyTV Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/babytv/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Cartoon Network MENA (720p)",
       "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
       "reason": "HTTP 403"
@@ -6046,11 +6166,6 @@
       "name": "Clubbing TV France",
       "url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
       "reason": "HTTP 504"
-    },
-    {
-      "name": "Discovery Kids Latin America (1080p)",
-      "url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Discovery World (1080p)",
@@ -6403,9 +6518,169 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Star Channel Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/starchannel/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Nickelodeon Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Nick Jr. Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/nickjr/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "E! Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/entertainment/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Discovery Channel Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Discovery Kids Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "TNT Latin America Pacific (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "TNT Series Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/tntseries/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Warner Channel (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Comedy Central Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Cinemax Latin America HD (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Cartoon Network Latin America South Pacific (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Cartoonito Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Tooncast (720p)",
+      "url": "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "HBO Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "HBO 2 Latin America HD (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/hbo2/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "HBO+ Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "HBO Pop Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "HBO Xtreme Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "HBO Signature Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "FX Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/fx/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Cinecanal (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "A&E Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/aye/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Lifetime Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/lifetime/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Sony Channel Andes HD (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/sony/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Sony Movies Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "AXN Latin America Andes (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/axn/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "AMC Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/amc/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "AMC Series Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/amcseries/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Pasiones Latin America HD (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "MTV Latin America (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/mtv/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Warner Channel (1080p)",
       "url": "http://38.250.174.39:8199/play/a03u/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "AXN Black Romania (576i)",
+      "url": "http://92.83.151.161:8808/play/a053/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "TNT Latin America Brazil (720p)",
@@ -6543,6 +6818,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "ShowVen TV (720p)",
+      "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "SportsMax News (1080p)",
       "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
       "reason": "URLError"
@@ -6551,6 +6831,11 @@
       "name": "Ve Plus Panregional (1080p)",
       "url": "http://190.61.114.186:8000/play/a03i/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Ve Plus Panregional (720p)",
+      "url": "https://cdnbarinas.tvzamora.com/veplus/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Nortena Tv (1080p)",
