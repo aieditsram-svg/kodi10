@@ -1,5 +1,5 @@
 #EXTM3U
-# Shows & Series channels, one link per channel, all languages, updated 2026-12-24 11:13 UTC
+# Shows & Series channels, one link per channel, all languages, updated 2026-12-24 17:44 UTC
 #EXTINF:-1 tvg-id="BabAlHara.sa@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/QtlnZbq.png" x-category="Shows & Series" tvg-language="Arabic" group-title="Arabic" height="1080",Bab Al Hara
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 tvg-id="beINDrama1.qa@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/d6AGFro.png" x-category="Shows & Series" tvg-language="Arabic" group-title="Arabic" height="720",beIN Drama 1
@@ -31,8 +31,8 @@ http://213.91.179.28:8000/play/a0cs
 http://213.91.179.28:8000/play/a0cr
 #EXTINF:-1 tvg-id="3CatPlatsbruts.es@SD" x-categories="Classic;Comedy;Public;Shows & Series" tvg-logo="https://i.imgur.com/49ZENis.png" x-category="Classic" tvg-language="Catalan" group-title="Catalan" height="1080",3Cat Plats bruts
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
-#EXTINF:-1 tvg-id="ParamountNetwork.nl@SD" x-categories="Shows & Series;Movies" tvg-logo="https://i.imgur.com/I0JJySN.png" x-category="Shows & Series" tvg-language="Dutch" group-title="Dutch",Paramount Network
-http://195.184.91.188:8080/play/14/index.m3u8
+#EXTINF:-1 tvg-id="VideolandDrama.tw@SD" x-categories="Shows & Series" tvg-logo="https://drama.videoland.com.tw/images/drama_logo.png" x-category="Shows & Series" tvg-language="Chinese" group-title="Chinese",Videoland Drama
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
 #EXTINF:-1 tvg-id="48Hours.us@US" x-categories="Shows & Series" tvg-logo="https://images.pluto.tv/channels/6299e5afdd5833000727e795/colorLogoPNG.png" x-category="Shows & Series" tvg-language="English" group-title="English" height="1080",48 Hours
 https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8
 #EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/w5SOfyJ.png" x-category="Shows & Series" tvg-language="English" group-title="English" height="1080",Europa Europa
@@ -66,22 +66,18 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.us@East" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/OwSlGMu.png" x-category="Shows & Series" tvg-language="English" group-title="English",Universal Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
-#EXTINF:-1 tvg-id="USANetwork.us@East" x-categories="Movies;Shows & Series;Sports;Comedy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" x-category="Movies" tvg-language="English" group-title="English",USA Network
-http://200.32.231.178/USA_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="USANetwork.us@East" x-categories="Movies;Shows & Series;Sports;Comedy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",USA Network
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="WeTV.us@East" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Wetv-july-2024-logo.svg/3840px-Wetv-july-2024-logo.svg.png" x-category="Shows & Series" tvg-language="English" group-title="English" height="1080",We TV
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 #EXTINF:-1 tvg-id="XPTVUS.es@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/1m7kDmc.png" x-category="Shows & Series" tvg-language="English" group-title="English" height="720",XPTV US
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 #EXTINF:-1 tvg-id="CrimeDistrict.fr@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/WQJ6Lbk.png" x-category="Shows & Series" tvg-language="French" group-title="French" height="540",Crime District
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="NovelaChannel.ci@SD" x-categories="Shows & Series" tvg-logo="https://i.ibb.co/V3pfjfB/novela-channel-telepack.jpg" x-category="Shows & Series" tvg-language="French" group-title="French",Novela Channel
-https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8
-#EXTINF:-1 tvg-id="NovelasTV.fr@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/HZw19jM.png" x-category="Shows & Series" tvg-language="French" group-title="French" height="504",Novelas TV
+#EXTINF:-1 tvg-id="NovelasTV.fr@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/HZw19jM.png" x-category="Shows & Series" tvg-language="French" group-title="French" height="720",Novelas TV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/xGGBbun.png" x-category="Shows & Series" tvg-language="French" group-title="French" height="504",Planete+ Crime
 http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
-#EXTINF:-1 tvg-id="SerieMax.ci@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/GaRQXHT.png" x-category="Shows & Series" tvg-language="French" group-title="French",Serie Max
-https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/uJC8rXr.png" x-category="Shows & Series" tvg-language="French" group-title="French" height="1080",Sony One Blacklist
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.de@HD" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg" x-category="Shows & Series" tvg-language="German" group-title="German",AXN White
@@ -95,19 +91,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Indonesia" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" x-category="Movies" tvg-language="Indonesian" group-title="Indonesian",AXN Asia Indonesia
 http://103.165.207.108:8000/play/a00n/index.m3u8
-#EXTINF:-1 tvg-id="DonnaTV.it@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/39cSNHs.png" x-category="Shows & Series" tvg-language="Italian" group-title="Italian",Donna TV
-https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
-#EXTINF:-1 tvg-id="SkyCrime.it@HD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/GtzBChY.png" x-category="Shows & Series" tvg-language="Italian" group-title="Italian" height="720",Sky Crime
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
-#EXTINF:-1 tvg-id="SkySerie.it@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/ofaaIKf.png" x-category="Shows & Series" tvg-language="Italian" group-title="Italian" height="720",Sky Serie
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
-#EXTINF:-1 tvg-id="SuperTV.it@SD" x-categories="General;Shows & Series" tvg-logo="https://i.imgur.com/hxF3yhw.png" x-category="General" tvg-language="Italian" group-title="Italian" height="720",Super TV
-https://59d7d6f47d7fc.streamlock.net/supertv/supertv/playlist.m3u8
-#EXTINF:-1 tvg-id="TopCrime.it@SD" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Top_Crime_-_Logo_2013.svg/960px-Top_Crime_-_Logo_2013.svg.png" x-category="Shows & Series" tvg-language="Italian" group-title="Italian",Top Crime
-https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="Twentyseven.it@HD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/960px-Twentyseven_logo.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Twentyseven HD
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
 #EXTINF:-1 tvg-id="AXNAsia.sg@Taiwan" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" x-category="Movies" tvg-language="Other" group-title="Other",AXN Asia Taiwan
 http://125.227.210.55:4050/VideoInput/play.ts
 #EXTINF:-1 tvg-id="TNTNovelas.us@ColombiaHD" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" x-category="Shows & Series" tvg-language="Other" group-title="Other",TNT Novelas ColombiaHD
@@ -123,6 +106,8 @@ http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="PolsatSeriale.pl@SD" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Polsat_Seriale_2021_gradient.svg/500px-Polsat_Seriale_2021_gradient.svg.png" x-category="Shows & Series" tvg-language="Polish" group-title="Polish",Polsat Seriale
 http://57.128.210.196:8080/196/index.m3u8
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Poland" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" x-category="Shows & Series" tvg-language="Polish" group-title="Polish" height="1080",Viasat Epic Drama Poland
+http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
 #EXTINF:-1 tvg-id="AWTV.br@HD" x-categories="Classic;Shows & Series" tvg-logo="https://i.imgur.com/2tdMyef.png" x-category="Classic" tvg-language="Portuguese" group-title="Portuguese",AWTV
 #EXTVLCOPT:http-referrer=https://awtv.com.br
 https://awtv.nuvemplay.live/hls/stream.m3u8
@@ -138,12 +123,10 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Romania" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" x-category="Shows & Series" tvg-language="Romanian" group-title="Romanian",Viasat Epic Drama Romania
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
-#EXTINF:-1 tvg-id="5minuttishiny.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian",5 minut tishiny
+#EXTINF:-1 tvg-id="5minuttishiny.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian" height="720",5 minut tishiny
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1 tvg-id="A2.ru@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/NqHla2V.png" x-category="Shows & Series" tvg-language="Russian" group-title="Russian",A2
 http://58.147.140.106:8000/play/a0jj/index.m3u8
-#EXTINF:-1 tvg-id="AmediaHit.ru@SD" x-categories="Movies;Shows & Series" tvg-logo="https://i.imgur.com/a8ZBGBw.png" x-category="Movies" tvg-language="Russian" group-title="Russian",Amedia Hit
-http://flussonic.linkintel.ru/amedia-hit/index.m3u8
 #EXTINF:-1 tvg-id="Balabol.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian" height="720",Balabol
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 #EXTINF:-1 tvg-id="FilmUADrama.ua@SD" x-categories="Movies;Shows & Series" tvg-logo="https://i.imgur.com/Hnwsh5d.png" x-category="Movies" tvg-language="Russian" group-title="Russian",FilmUADrama
@@ -162,7 +145,7 @@ https://cdn-dvr.ntv.ru/Pes/index.m3u8
 http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 tvg-id="Shef.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian" height="720",Shef
 https://cdn-dvr.ntv.ru/Shef/index.m3u8
-#EXTINF:-1 tvg-id="Skorayapomoshch.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian" height="720",Skoraya pomoshch
+#EXTINF:-1 tvg-id="Skorayapomoshch.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian",Skoraya pomoshch
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Lyubov.ru@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/4EFh0nu.png" x-category="Shows & Series" tvg-language="Russian" group-title="Russian",Smotrim 100% Lyubov
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
@@ -195,7 +178,7 @@ http://200.115.120.1:8000/play/ca020/index.m3u8
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",HBO 2 Latin America HD
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",HBO Xtreme Latin America
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",HBO Xtreme Latin America
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 tvg-id="LaRosadeGuadalupe.us@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/tK9zOgo.png" x-category="Shows & Series" tvg-language="Spanish" group-title="Spanish",La Rosa de Guadalupe
 http://192.168.1.36:8080/canal.m3u8
@@ -217,7 +200,7 @@ https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl@SD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Star Channel
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Star Channel Latin America
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@South" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Star Channel Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
@@ -238,6 +221,8 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:-1 tvg-id="UnivisionTlnovelas.us@SD" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Univision_tlnovelas_%282019%29.svg/960px-Univision_tlnovelas_%282019%29.svg.png" x-category="Shows & Series" tvg-language="Spanish" group-title="Spanish",Univision Tlnovelas
 http://200.115.120.1:8000/play/ca110/index.m3u8
+#EXTINF:-1 tvg-id="VinTV.es@SD" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png" x-category="Shows & Series" tvg-language="Spanish" group-title="Spanish" height="720",VinTV
+http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
 #EXTINF:-1 tvg-id="VSeries.se@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/lAw6MgO.png" x-category="Shows & Series" tvg-language="Swedish" group-title="Swedish" height="1080",V Series
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 #EXTINF:-1 tvg-id="CNBCe.tr@SD" x-categories="Business;Shows & Series" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" x-category="Business" tvg-language="Turkish" group-title="Turkish" height="1080",CNBC-e
@@ -248,9 +233,9 @@ http://90.183.52.46:4000/play/a065/index.m3u8
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Vietnam" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" x-category="Movies" tvg-language="Vietnamese" group-title="Vietnamese",AXN Asia Vietnam
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
-#EXTINF:-1 tvg-id="HTV3.vn@SD" x-categories="Shows & Series;Entertainment;General" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese",HTV3
+#EXTINF:-1 tvg-id="HTV3.vn@SD" x-categories="Shows & Series;Entertainment;General" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",HTV3
 https://dethich.pw/htv3/index.m3u8
-#EXTINF:-1 tvg-id="HTVCMovies.vn@SD" x-categories="Shows & Series;Movies" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese",HTVC Movies
+#EXTINF:-1 tvg-id="HTVCMovies.vn@SD" x-categories="Shows & Series;Movies" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",HTVC Movies
 https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 tvg-id="ONCine.vn@SD" x-categories="Shows & Series" tvg-logo="https://i.ibb.co/Jw0J5fnW/IMG-2509.png" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese",ON Cine
 https://freem3u.xyz/api/live/play.m3u8?vid=176
