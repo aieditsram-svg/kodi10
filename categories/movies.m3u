@@ -1,9 +1,11 @@
 #EXTM3U
-# Movies channels, one link per channel, all languages, updated 2026-12-24 17:44 UTC
+# Movies channels, one link per channel, all languages, updated 2026-12-24 22:12 UTC
 #EXTINF:-1 tvg-id="RTSHShqip.al@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/88kRsW3.png" x-category="Movies" tvg-language="Albanian" group-title="Albanian",RTSH Shqip
 http://178.33.11.6:8696/live/rtshshqip/playlist.m3u8
 #EXTINF:-1 tvg-id="Aflam.sa@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/cTLj7Yt.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="1080",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/XqQxO9J.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="720",Aflam TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/SmAq8yM.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="720",beIN Movies 1 Premiere
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/jMGd93V.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="720",beIN Movies 2 Action
@@ -32,7 +34,7 @@ https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 tvg-id="MoviesThriller.sa@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/JWihdcl.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="1080",Movies Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 tvg-id="NileDrama.eg@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/FasJFMM.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic",Nile Drama
+#EXTINF:-1 tvg-id="NileDrama.eg@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/FasJFMM.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="576",Nile Drama
 #EXTVLCOPT:http-referrer=https://entv.dz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 http://185.9.2.18/chid_352/index.m3u8
@@ -92,6 +94,15 @@ http://213.91.179.28:8000/play/a06b
 #EXTINF:-1 tvg-id="Diema.bg@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",Diema
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a045
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Bulgaria" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",FILMBOX+ Emotion Bulgaria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a04r
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Bulgaria" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",FILMBOX+ Love & Crime Bulgaria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a066
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Bulgaria" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",FILMBOX+ One Bulgaria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a06i
 #EXTINF:-1 tvg-id="KinoNova.bg@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/hMqEY0J.png" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",Kino Nova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a041
@@ -157,6 +168,10 @@ http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.cz@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" x-category="Movies" tvg-language="Czech" group-title="Czech",Warner TV
 http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Nederland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" x-category="Movies" tvg-language="Dutch" group-title="Dutch",FILMBOX+ One Nederland
+http://46.149.191.219:9100/play/a015
+#EXTINF:-1 tvg-id="ParamountNetwork.nl@SD" x-categories="Shows & Series;Movies" tvg-logo="https://i.imgur.com/I0JJySN.png" x-category="Shows & Series" tvg-language="Dutch" group-title="Dutch",Paramount Network
+http://195.184.91.188:8080/play/14/index.m3u8
 #EXTINF:-1 tvg-id="TVCARiBCinema.sx@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/fvGlwKo.png" x-category="Movies" tvg-language="Dutch" group-title="Dutch" height="720",TVCARiB Cinema
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 #EXTINF:-1 tvg-id="ABNBibleMoviesChannel.us@SD" x-categories="Devotional;Movies" tvg-logo="https://i.imgur.com/NCqZdaL.png" x-category="Devotional" tvg-language="English" group-title="English",ABN Bible Movies
@@ -169,7 +184,7 @@ http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Hungary" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" x-category="Movies" tvg-language="English" group-title="English",AMC Europe Hungary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/amc_hun/index.m3u8
-#EXTINF:-1 tvg-id="AmericanHorrors.us@SD" x-categories="Movies" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" x-category="Movies" tvg-language="English" group-title="English" height="480",American Horrors
+#EXTINF:-1 tvg-id="AmericanHorrors.us@SD" x-categories="Movies" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" x-category="Movies" tvg-language="English" group-title="English" height="240",American Horrors
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTINF:-1 tvg-id="AneflixLive.us@HD" x-categories="Movies" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" x-category="Movies" tvg-language="English" group-title="English",Aneflix Live
 #EXTVLCOPT:http-referrer=https://vaughn.live/
@@ -191,6 +206,9 @@ http://92.83.151.161:8808/play/a053/index.m3u8
 http://88.212.15.50/live/axn_hun/index.m3u8
 #EXTINF:-1 tvg-id="AXNCEE.es@RomaniaHD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="English" group-title="English",AXN CEE Romania HD
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+#EXTINF:-1 tvg-id="AXNCrime.us@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017" x-category="Movies" tvg-language="English" group-title="English",AXN Crime
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/viasat_film/index.m3u8
 #EXTINF:-1 tvg-id="BoxHits.vn@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/kL9ubfw.png" x-category="Movies" tvg-language="English" group-title="English",Box Hits
 http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 tvg-id="Charge.us@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/1rxmu2u.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",Charge!
@@ -199,8 +217,10 @@ https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="CineSony.us@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/bZWoDTg.png" x-category="Movies" tvg-language="English" group-title="English",Cine Sony
 http://186.148.196.82:8001/play/a0a4
-#EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/zN8mfDR.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",Cinema One Global
+#EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/zN8mfDR.png" x-category="Movies" tvg-language="English" group-title="English" height="720",Cinema One Global
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" x-categories="Movies" tvg-logo="https://i.imgur.com/D2qNVZ7.png" x-category="Movies" tvg-language="English" group-title="English",CinemaWorld Vietnam
+http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@HD" x-categories="Movies" tvg-logo="https://freem3u.xyz/static/images/global/cinemax.png" x-category="Movies" tvg-language="English" group-title="English",Cinemax Asia HD
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" x-categories="Movies" tvg-logo="https://freem3u.xyz/static/images/global/cinemax.png" x-category="Movies" tvg-language="English" group-title="English",Cinemax Asia Taiwan
@@ -223,11 +243,20 @@ http://103.250.28.74:8000/play/a02k/index.m3u8
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" x-category="Movies" tvg-language="English" group-title="English",FILMBOX+ Comedy Romania
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Adria" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="English" group-title="English" height="720",FILMBOX+ Emotion Adria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" x-category="Movies" tvg-language="English" group-title="English",FILMBOX+ Festival HD
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Adria" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" x-category="Movies" tvg-language="English" group-title="English" height="720",FILMBOX+ Hits Adria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Hungary" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" x-category="Movies" tvg-language="English" group-title="English",FILMBOX+ Hits Hungary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/fb_premium_hungary/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Adria" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" x-category="Movies" tvg-language="English" group-title="English" height="720",FILMBOX+ Love & Crime Adria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Romania" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" x-category="Movies" tvg-language="English" group-title="English",FILMBOX+ Love & Crime Romania
 https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" x-categories="Movies" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",FreeTV Movies 10 Stars
@@ -301,9 +330,9 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="ScaresbyShudder.us@SD" x-categories="Movies" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" x-category="Movies" tvg-language="English" group-title="English" height="1080",Scares by Shudder
 https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="Showtime2.us@East" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",Showtime 2
+#EXTINF:-1 tvg-id="Showtime2.us@East" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" x-category="Movies" tvg-language="English" group-title="English" height="720",Showtime 2
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
-#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/CLyGvZZ.png" x-category="Movies" tvg-language="English" group-title="English" height="432",Showtime Showcase
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/CLyGvZZ.png" x-category="Movies" tvg-language="English" group-title="English" height="720",Showtime Showcase
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 #EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626" x-category="Movies" tvg-language="English" group-title="English",SkyShowtime 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
@@ -326,7 +355,7 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us@East" x-categories="Movies;Shows & Series" tvg-logo="https://i.imgur.com/4fMWhUE.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
-#EXTINF:-1 tvg-id="TCM.es@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/juCNJxd.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",TCM
+#EXTINF:-1 tvg-id="TCM.es@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/juCNJxd.png" x-category="Movies" tvg-language="English" group-title="English" height="720",TCM
 http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCMCinema.fr@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/fT4XxM6.png" x-category="Movies" tvg-language="English" group-title="English" height="720",TCM Cinema
 http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
@@ -347,7 +376,7 @@ http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-id="UniversalComedy.us@SD" x-categories="Movies;Comedy;Shows & Series" tvg-logo="https://i.imgur.com/avBL8pQ.png" x-category="Movies" tvg-language="English" group-title="English",Universal Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
-#EXTINF:-1 tvg-id="USANetwork.us@East" x-categories="Movies;Shows & Series;Sports;Comedy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",USA Network
+#EXTINF:-1 tvg-id="USANetwork.us@East" x-categories="Movies;Shows & Series;Sports;Comedy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" x-category="Movies" tvg-language="English" group-title="English" height="720",USA Network
 http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ro@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" x-category="Movies" tvg-language="English" group-title="English",Viasat Kino
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
@@ -376,6 +405,8 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_cha
 https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="Action.fr@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/Zv9VsVq.png" x-category="Movies" tvg-language="French" group-title="French" height="540",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/XqQxO9J.png" x-category="Movies" tvg-language="French" group-title="French" height="720",Aflam TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" x-categories="Culture;Movies;Music;Entertainment" tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" x-category="Culture" tvg-language="French" group-title="French" height="720",AnimationVideoPhoto WebTV
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 #EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" x-categories="Movies" tvg-logo="https://i.imgur.com/RPZFpcH.png" x-category="Movies" tvg-language="French" group-title="French" height="720",Canal+ Box Office
@@ -409,6 +440,12 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 http://46.244.99.71:8181/stream/35/index.m3u8
 #EXTINF:-1 tvg-id="ServusTV.at@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/6W637Gn.png" x-category="Movies" tvg-language="German" group-title="German",ServusTV
 https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8
+#EXTINF:-1 tvg-id="Action24.gr@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png" x-category="Movies" tvg-language="Greek" group-title="Greek" height="1080",Action 24
+http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlfaDramas.gr@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/wnVEvRM.png" x-category="Movies" tvg-language="Greek" group-title="Greek" height="720",Alfa Dramas
+https://av.hellasnet.tv/rst/alf/index.m3u8
+#EXTINF:-1 tvg-id="GroovyTV.gr@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/ZYNQuf1.png" x-category="Movies" tvg-language="Greek" group-title="Greek" height="536",Groovy TV
+http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
 #EXTINF:-1 tvg-id="LaxmiTVGujarati.in@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/8wLfkl9.jpg" x-category="Movies" tvg-language="Gujarati" group-title="Gujarati",Laxmi TV Gujarati
 http://27.124.71.27/Sun_Bangla/index.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" x-categories="Movies" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" x-category="Movies" tvg-language="Hebrew" group-title="Hebrew" height="1080",FreeTV Movies 10 Stars
@@ -484,7 +521,7 @@ https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/in
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-id="SouthStation.in@HD" x-categories="Movies" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png" x-category="Movies" tvg-language="Hindi" group-title="Hindi" height="1080",South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-#EXTINF:-1 tvg-id="TheMovieClub.in@HD" x-categories="Movies" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png" x-category="Movies" tvg-language="Hindi" group-title="Hindi",The Movie Club
+#EXTINF:-1 tvg-id="TheMovieClub.in@HD" x-categories="Movies" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png" x-category="Movies" tvg-language="Hindi" group-title="Hindi" height="360",The Movie Club
 https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 #EXTINF:-1 tvg-id="TheMovieClub.in@Plus2" x-categories="Movies" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png" x-category="Movies" tvg-language="Hindi" group-title="Hindi" height="1080",The Movie Club +2
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
@@ -498,19 +535,93 @@ https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-a
 #EXTINF:-1 tvg-id="AXNCEE.es@Hungary" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",AXN CEE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/axn_hun/index.m3u8
+#EXTINF:-1 tvg-id="FilmCafe.hu@Hungary" x-categories="Movies" tvg-logo="https://i.imgur.com/jaKRnzU.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",Film Cafe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/film_cafe/index.m3u8
+#EXTINF:-1 tvg-id="FilmPlus.hu@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/OWqzJyy.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",Film+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
+#EXTINF:-1 tvg-id="Film4.hu@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",Film4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/film4_hun/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Magyar" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",FILMBOX+ Comedy Magyar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Hungary" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",FILMBOX+ Emotion Hungary
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Magyar" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",FILMBOX+ Love & Crime Magyar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Magyar" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",FILMBOX+ One Magyar
 http://88.212.7.14/live/filmbox_hungary/index.m3u8
+#EXTINF:-1 tvg-id="MagyarMoziTV.hu@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/cXajs8V.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",Magyar Mozi TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/mozi/index.m3u8
+#EXTINF:-1 tvg-id="MAX4.hu@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",MAX4
+http://141.94.193.53/MAX4_HD/index.m3u8
+#EXTINF:-1 tvg-id="MoziPlus.hu@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/LtCnPFJ.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",Mozi+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/mozi_plusz/index.m3u8
+#EXTINF:-1 tvg-id="Moziverzum.hu@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/NMifecQ.png" x-category="Movies" tvg-language="Hungarian" group-title="Hungarian",Moziverzum
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/moziverzum/index.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Indonesia" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" x-category="Movies" tvg-language="Indonesian" group-title="Indonesian",AXN Asia Indonesia
 http://103.165.207.108:8000/play/a00n/index.m3u8
 #EXTINF:-1 tvg-id="GalaxyPremium.id@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/oGKtYYG.png" x-category="Movies" tvg-language="Indonesian" group-title="Indonesian",Galaxy Premium
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8
+#EXTINF:-1 tvg-id="Cine34.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Cine 34
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8
+#EXTINF:-1 tvg-id="Cine34.it@HD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Cine34 HD
+https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it@HD" x-categories="Movies" tvg-logo="https://i.imgur.com/0FjxXU9.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="720",Rai Movie HD
+http://team-tv.co:81/raimovie/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaAction.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Sky Cinema Action
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://109.169.87.42:8080/stream/26/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaCollection.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Sky Cinema Collection
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://109.169.87.42:8080/stream/18/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg" x-category="Movies" tvg-language="Italian" group-title="Italian" height="720",Sky Cinema Comedy
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg" x-category="Movies" tvg-language="Italian" group-title="Italian" height="1080",Sky Cinema Drama
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDue.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Sky Cinema Due
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://109.169.87.42:8080/stream/10/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaFamily.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Sky Cinema Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://109.169.87.42:8080/stream/22/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaSuspense.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Cinema_Suspense_-_Logo_2021.svg/960px-Sky_Cinema_Suspense_-_Logo_2021.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Sky Cinema Suspense
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://109.169.87.42:8080/stream/30/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaUno.it@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sky_Cinema_Uno_-_Logo_2021.svg/960px-Sky_Cinema_Uno_-_Logo_2021.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Sky Cinema Uno
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://109.169.87.42:8080/stream/2/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tSH7Jo8.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="720",Sky Primafila 1
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tSH7Jo8.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="720",Sky Primafila 10
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tSH7Jo8.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="800",Sky Primafila 16
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tSH7Jo8.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="1080",Sky Primafila 18
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tSH7Jo8.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="720",Sky Primafila 2
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tSH7Jo8.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="720",Sky Primafila 4
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tSH7Jo8.png" x-category="Movies" tvg-language="Italian" group-title="Italian" height="720",Sky Primafila 5
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+#EXTINF:-1 tvg-id="Twentyseven.it@HD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/960px-Twentyseven_logo.svg.png" x-category="Movies" tvg-language="Italian" group-title="Italian",Twentyseven HD
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
 #EXTINF:-1 tvg-id="PublicMovies.in@SD" x-categories="Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143686_ld_h9_aa.png?lock=720x540" x-category="Movies" tvg-language="Kannada" group-title="Kannada" height="720",Public Movies
 https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
+#EXTINF:-1 tvg-id="MovifyKino.lv@SD" x-categories="Movies;Classic" tvg-logo="https://i.imgur.com/XIk5EJN.png" x-category="Movies" tvg-language="Latvian" group-title="Latvian",Movify Kino
+#EXTVLCOPT:http-referrer=https://void.greenhosting.ru/
+https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8
 #EXTINF:-1 tvg-id="AsianetCinema.in@SD" x-categories="Movies" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" x-category="Movies" tvg-language="Malayalam" group-title="Malayalam" height="1080",Asianet Cinema
 https://d2de7cj2i2iwkc.cloudfront.net/asianet/master.m3u8
 #EXTINF:-1 tvg-id="AsianetMovies.in@SD" x-categories="Movies" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7227/1782288617227-h.jpg" x-category="Movies" tvg-language="Malayalam" group-title="Malayalam",Asianet Movies
@@ -535,20 +646,39 @@ https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://tv.alterna.ar/live.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Taiwan" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" x-category="Movies" tvg-language="Other" group-title="Other",AXN Asia Taiwan
 http://125.227.210.55:4050/VideoInput/play.ts
-#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Panregional" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="Other" group-title="Other",AXN Latin America
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Panregional" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="Other" group-title="Other" height="1080",AXN Latin America
 http://15.204.246.24:8080/AXNHD/index.m3u8
 #EXTINF:-1 tvg-id="BIZCinema.uz@SD" x-categories="Movies" tvg-logo="https://biztv.uz/static/media/biz-cinema.286b83dc.png" x-category="Movies" tvg-language="Other" group-title="Other",BIZ Cinema
 https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
 #EXTINF:-1 tvg-id="BollywoodHD.ro@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/scDKOLS.png" x-category="Movies" tvg-language="Other" group-title="Other",Bollywood HD
 http://103.213.31.109:90/BollywoodHD/playlist.m3u8
-#EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/zN8mfDR.png" x-category="Movies" tvg-language="Other" group-title="Other" height="1080",Cinema One Global
+#EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/zN8mfDR.png" x-category="Movies" tvg-language="Other" group-title="Other" height="720",Cinema One Global
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" x-categories="Movies" tvg-logo="https://freem3u.xyz/static/images/global/cinemax.png" x-category="Movies" tvg-language="Other" group-title="Other",Cinemax Asia Taiwan
 http://125.227.210.55:1001/VideoInput/play.ts
 #EXTINF:-1 tvg-id="EBSCinema.us@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/fewPTFE.png" x-category="Movies" tvg-language="Other" group-title="Other" height="720",EBS Cinema
 https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
+#EXTINF:-1 tvg-id="FilmCafe.hu@Romania" x-categories="Movies" tvg-logo="https://i.imgur.com/jaKRnzU.png" x-category="Movies" tvg-language="Other" group-title="Other",Film Cafe Romania
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Czechia" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" x-category="Movies" tvg-language="Other" group-title="Other",FILMBOX+ Comedy Czechia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Czechia" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="Other" group-title="Other",FILMBOX+ Emotion Czechia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Czechia" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" x-category="Movies" tvg-language="Other" group-title="Other",FILMBOX+ Hits Czechia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Czechia" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" x-category="Movies" tvg-language="Other" group-title="Other",FILMBOX+ Love & Crime
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Czechia" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" x-category="Movies" tvg-language="Other" group-title="Other",FILMBOX+ One Czechia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_filmbox/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" x-categories="Movies" tvg-logo="https://freem3u.xyz/static/images/global/hbo.png" x-category="Movies" tvg-language="Other" group-title="Other",HBO Asia Taiwan
 http://125.227.210.55:1003/VideoInput/play.ts
+#EXTINF:-1 tvg-id="ItageTV.ng@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/FP1aUPw.jpg" x-category="Movies" tvg-language="Other" group-title="Other" height="480",Itage TV
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Kinoteatr.uz@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/emH1BgC.png" x-category="Movies" tvg-language="Other" group-title="Other" height="576",Kinoteatr
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1 tvg-id="KomsanTV.kh@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/SNTf2r3.png" x-category="Movies" tvg-language="Other" group-title="Other",Komsan TV
@@ -556,8 +686,12 @@ http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
 #EXTINF:-1 tvg-id="MNPlus.mn@SD" x-categories="Movies" tvg-logo="https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg" x-category="Movies" tvg-language="Other" group-title="Other" height="720",MN+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8
+#EXTINF:-1 tvg-id="MWDMovies.mm@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/5KRsqeF.png" x-category="Movies" tvg-language="Other" group-title="Other",MWD Movies
+http://203.81.84.130/hls/mwd_movie/index.m3u8
 #EXTINF:-1 tvg-id="nowBaoguSuperstars.hk@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/d2atGOi.png" x-category="Movies" tvg-language="Other" group-title="Other",now Baogu Superstars
 http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+#EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" x-categories="Movies" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" x-category="Movies" tvg-language="Other" group-title="Other" height="1080",Silk Way Cinema
+https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" x-category="Movies" tvg-language="Other" group-title="Other",Viasat Kino Action
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_action
@@ -568,6 +702,8 @@ http://138.201.201.47/playlist.php?id=viasat_comedy
 https://live.presstv.co.uk/hls/ifilm2.m3u8
 #EXTINF:-1 tvg-id="iFilmPersian.ir@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" x-category="Movies" tvg-language="Persian" group-title="Persian",iFilm Persian
 https://live.presstv.co.uk/hls/ifilmfa.m3u8
+#EXTINF:-1 tvg-id="MaahTV.my@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/FkyueH6.png" x-category="Movies" tvg-language="Persian" group-title="Persian",Maah TV
+https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Tamasha.ir@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png" x-category="Movies" tvg-language="Persian" group-title="Persian" height="1082",Tamasha
 http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Poland" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="1080",AMC Europe Poland
@@ -576,7 +712,7 @@ http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
 http://185.227.34.179:8080/axn-black/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="720",FILMBOX+ Comedy
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="720",FILMBOX+ Emotion
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="1080",FILMBOX+ Emotion
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="1080",FILMBOX+ Hits
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
@@ -640,6 +776,8 @@ https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8
 #EXTINF:-1 tvg-id="CineWow.ro@SD" x-categories="Movies" tvg-logo="https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png" x-category="Movies" tvg-language="Romanian" group-title="Romanian",CineWow
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
+#EXTINF:-1 tvg-id="FilmMania.hu@Romania" x-categories="Movies" tvg-logo="https://i.imgur.com/crhsomk.png" x-category="Movies" tvg-language="Romanian" group-title="Romanian",Film Mania Romania
+https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="FilmNow.ro@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/sSoRvGz.png" x-category="Movies" tvg-language="Romanian" group-title="Romanian",Film Now
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Romania" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" x-category="Movies" tvg-language="Romanian" group-title="Romanian",FILMBOX+ Hits Romania
@@ -719,6 +857,8 @@ http://88.212.15.50/live/test_dom_kino_premium/playlist.m3u8
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Evrokino.ru@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/8LPtPf6.png" x-category="Movies" tvg-language="Russian" group-title="Russian",Evrokino
 http://176.118.197.101/Evrokino/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@UkraineBaltics" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" x-category="Movies" tvg-language="Russian" group-title="Russian",FILMBOX+ One Ukraine & Baltics
+https://s70378.cdn.ngenix.net/filmbox/index.m3u8
 #EXTINF:-1 tvg-id="FilmUADrama.ua@SD" x-categories="Movies;Shows & Series" tvg-logo="https://i.imgur.com/Hnwsh5d.png" x-category="Movies" tvg-language="Russian" group-title="Russian",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="HorosheeKino.ru@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/ZbOqfy4.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="1080",Horoshee Kino
@@ -747,6 +887,9 @@ https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/95Y8jb6.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="576",Mosfilm Gold Collection
 http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-id="MovifyKino.lv@SD" x-categories="Movies;Classic" tvg-logo="https://i.imgur.com/XIk5EJN.png" x-category="Movies" tvg-language="Russian" group-title="Russian",Movify Kino
+#EXTVLCOPT:http-referrer=https://void.greenhosting.ru/
+https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/8RN3tQC.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="576",Muzhskoe kino
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoy.ru@HD" x-categories="Movies" tvg-logo="https://i.imgur.com/xyztpBf.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="576",Muzhskoy HD
@@ -759,6 +902,8 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/cQN0P2B.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="576",Russkiy roman
 https://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" x-categories="Movies" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="1080",Silk Way Cinema
+https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru@SD" x-categories="Movies" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" x-category="Movies" tvg-language="Russian" group-title="Russian",Smotrim 100% Gorkogo
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD" x-categories="Movies;Classic" tvg-logo="https://i.imgur.com/aASNpKq.png" x-category="Movies" tvg-language="Russian" group-title="Russian",Smotrim 100% Klassika
@@ -801,6 +946,8 @@ http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="KinoTV.ru@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/sMpamNO.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="576",КИНОТВ
 https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Slovakia" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" x-category="Movies" tvg-language="Slovak" group-title="Slovak",Canal+ Action Europe Slovakia
+http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" x-categories="Music;Culture;Entertainment;Documentary;Movies;General" tvg-logo="https://tv.alterna.ar/alternatv.png" x-category="Music" tvg-language="Spanish" group-title="Spanish",Alterna TV
 https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Spain" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",AMC Europe Spain
@@ -845,7 +992,7 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
 http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 tvg-id="CineAr.ar@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/Iozv4tT.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Cine.Ar
 http://200.50.155.180:8010/play/a0h12/index.m3u8
-#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Cinecanal
+#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Cinecanal
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@Pacific" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Cinecanal Pacific
 http://138.121.15.230:9002/CINECANAL/index.m3u8
@@ -885,13 +1032,13 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOMundiLatinAmerica.us@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",HBO Mundi Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",HBO Xtreme Latin America
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",HBO Xtreme Latin America
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",HBO+ Latin America
+#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",HBO+ Latin America
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="LifetimeMovies.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/BWmqYTO.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Lifetime Movies
 http://23.237.104.27:8080/USA_LMN/index.m3u8
-#EXTINF:-1 tvg-id="Maxcine.us@HD" x-categories="Movies" tvg-logo="https://gia.tv/streams/pptv/208138.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="720",Maxcine
+#EXTINF:-1 tvg-id="Maxcine.us@HD" x-categories="Movies" tvg-logo="https://gia.tv/streams/pptv/208138.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="480",Maxcine
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
 #EXTINF:-1 tvg-id="Maxcine2.us@HD" x-categories="Movies" tvg-logo="https://gia.tv/streams/pptv/209163.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="480",Maxcine 2
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
@@ -929,7 +1076,7 @@ https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl@SD" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Star Channel
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Star Channel Latin America
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@South" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Star Channel Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
@@ -947,7 +1094,7 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 http://38.250.174.39:8199/play/a03u/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@Colombia" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Warner Channel Colombia
 https://tinyurl.com/COLwarnerchannel
-#EXTINF:-1 tvg-id="WarnerChannel.us@Mexico" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Warner Channel Mexico
+#EXTINF:-1 tvg-id="WarnerChannel.us@Mexico" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Warner Channel Mexico
 http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@South" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish",Warner Channel South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
@@ -976,7 +1123,7 @@ https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
 #EXTINF:-1 tvg-id="StarTamilTelevision.lk@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/fjHcr9z.jpg" x-category="Movies" tvg-language="Tamil" group-title="Tamil",Star Tamil Television
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
-#EXTINF:-1 tvg-id="SuriyanTV.in@SD" x-categories="Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/2025-11-06/2511063356010.jpg" x-category="Movies" tvg-language="Tamil" group-title="Tamil",Suriyan TV
+#EXTINF:-1 tvg-id="SuriyanTV.in@SD" x-categories="Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/2025-11-06/2511063356010.jpg" x-category="Movies" tvg-language="Tamil" group-title="Tamil" height="576",Suriyan TV
 https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 #EXTINF:-1 tvg-id="ThalaaTV.in@HD" x-categories="Movies" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" x-category="Movies" tvg-language="Tamil" group-title="Tamil" height="1080",Thalaa TV
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
@@ -1013,6 +1160,8 @@ https://s3.ideationtec.live/Filmax/Filmax.m3u8
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 tvg-id="BoxHits.vn@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/kL9ubfw.png" x-category="Movies" tvg-language="Vietnamese" group-title="Vietnamese",Box Hits
 http://antm.dynu.net:14285/rtp/232.84.1.10:8034
+#EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" x-categories="Movies" tvg-logo="https://i.imgur.com/D2qNVZ7.png" x-category="Movies" tvg-language="Vietnamese" group-title="Vietnamese",CinemaWorld Vietnam
+http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Vietnam" x-categories="Movies" tvg-logo="https://freem3u.xyz/static/images/global/cinemax.png" x-category="Movies" tvg-language="Vietnamese" group-title="Vietnamese",Cinemax Asia Vietnam
 http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 #EXTINF:-1 tvg-id="HBOAsia.sg@Vietnam" x-categories="Movies" tvg-logo="https://freem3u.xyz/static/images/global/hbo.png" x-category="Movies" tvg-language="Vietnamese" group-title="Vietnamese",HBO Asia

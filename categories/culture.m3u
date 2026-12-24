@@ -1,5 +1,9 @@
 #EXTM3U
-# Culture channels, one link per channel, all languages, updated 2026-12-24 17:44 UTC
+# Culture channels, one link per channel, all languages, updated 2026-12-24 22:12 UTC
+#EXTINF:-1 tvg-id="IshtarTV.iq@SD" x-categories="Culture;Music;Devotional" tvg-logo="https://i.imgur.com/qzApokm.png" x-category="Culture" tvg-language="Arabic" group-title="Arabic" height="1080",Ishtar TV
+https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleMaroc.ma@SD" x-categories="Entertainment;News;Culture" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" x-category="Entertainment" tvg-language="Arabic" group-title="Arabic" height="1080",Tele Maroc
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 #EXTINF:-1 tvg-id="JTBSClassic.in@Main" x-categories="Devotional;Culture" tvg-logo="https://jtbsclassic.dpdns.org/logo.png" x-category="Devotional" tvg-language="Bengali" group-title="Bengali" height="720",JTBS Classic
 https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" x-categories="Culture;Movies;Music;Entertainment" tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" x-category="Culture" tvg-language="English" group-title="English" height="720",AnimationVideoPhoto WebTV
@@ -17,6 +21,8 @@ http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/inde
 https://sb.err.ee/live/etv2.m3u8
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" x-categories="Culture;Movies;Music;Entertainment" tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" x-category="Culture" tvg-language="French" group-title="French" height="720",AnimationVideoPhoto WebTV
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+#EXTINF:-1 tvg-id="TeleMaroc.ma@SD" x-categories="Entertainment;News;Culture" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" x-category="Entertainment" tvg-language="French" group-title="French" height="1080",Tele Maroc
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 #EXTINF:-1 tvg-id="AndyHaryana.in@SD" x-categories="Culture;Music" tvg-logo="https://i.imgur.com/rmCBD3e.png" x-category="Culture" tvg-language="Hindi" group-title="Hindi",Andy Haryana
 https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
 #EXTINF:-1 tvg-id="DDBharati.in@SD" x-categories="Culture" tvg-logo="https://dtil.tmsimg.com/assets/s142779_ld_h15_aa.png?lock=720x540" x-category="Culture" tvg-language="Hindi" group-title="Hindi" height="576",DD Bharati
@@ -28,6 +34,8 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/in
 https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCAmerica.us@SD" x-categories="Culture;Entertainment;Music" tvg-logo="https://i.imgur.com/RRc23ra.png" x-category="Culture" tvg-language="Korean" group-title="Korean",MBC America
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
+#EXTINF:-1 tvg-id="LRTPlius.lt@SD" x-categories="Culture;Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" x-category="Culture" tvg-language="Lithuanian" group-title="Lithuanian",LRT Plius
+https://stream-live.lrt.lt/plius/master.m3u8
 #EXTINF:-1 tvg-id="OdishaTV.in@SD" x-categories="Culture" tvg-logo="https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540" x-category="Culture" tvg-language="Odia" group-title="Odia" height="720",Odisha TV
 https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar@HD" x-categories="Music;Culture;Entertainment;Documentary;Movies;General" tvg-logo="https://tv.alterna.ar/alternatv.png" x-category="Music" tvg-language="Other" group-title="Other",Alterna TV
@@ -36,9 +44,11 @@ https://tv.alterna.ar/live.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/381/master.m3u8
 #EXTINF:-1 tvg-id="ManasTV.kg@SD" x-categories="Education;Culture;Entertainment" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" x-category="Education" tvg-language="Other" group-title="Other",Manas TV
-http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0
+http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-id="PamirTV.ca@SD" x-categories="Culture;Music" tvg-logo="https://i.imgur.com/sCBbBOj.png" x-category="Culture" tvg-language="Other" group-title="Other",Pamir TV
 http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
+#EXTINF:-1 tvg-id="YES.mv@SD" x-categories="Entertainment;Sports;Culture" tvg-logo="https://i.imgur.com/HARIGQl.png" x-category="Entertainment" tvg-language="Other" group-title="Other",YES
+https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" x-categories="Music;Culture;Entertainment;Documentary;Movies;General" tvg-logo="https://tv.alterna.ar/alternatv.png" x-category="Music" tvg-language="Spanish" group-title="Spanish",Alterna TV
 https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 tvg-id="Capital21.mx@SD" x-categories="Culture;Entertainment" tvg-logo="https://i.imgur.com/8ign49i.png" x-category="Culture" tvg-language="Spanish" group-title="Spanish",Capital 21
@@ -54,7 +64,7 @@ https://edge.enhdtv.com/8054/index.m3u8
 #EXTINF:-1 tvg-id="ShowVenTV.ve@SD" x-categories="Culture;Music" tvg-logo="https://i.imgur.com/AJIN8Dc.png" x-category="Culture" tvg-language="Spanish" group-title="Spanish",ShowVen TV
 http://200.59.191.177:8000/play/a0lf/index.m3u8
 #EXTINF:-1 tvg-id="ManasTV.kg@SD" x-categories="Education;Culture;Entertainment" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" x-category="Education" tvg-language="Turkish" group-title="Turkish",Manas TV
-http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0
+http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-id="HTVCPureVietnamese.vn@SD" x-categories="Culture;Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png" x-category="Culture" tvg-language="Vietnamese" group-title="Vietnamese",HTVC Pure Vietnamese
 https://freem3u.xyz/api/live/play.m3u8?vid=13
 #EXTINF:-1 tvg-id="VinhLongTV2.vn@SD" x-categories="Culture;Entertainment" tvg-logo="https://i.imgur.com/iluoazf.png" x-category="Culture" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",Vinh Long TV 2
