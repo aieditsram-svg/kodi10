@@ -1,5 +1,5 @@
 #EXTM3U
-# Working HD channels (720p+), all languages, updated 2026-12-26 14:29 UTC
+# Working HD channels (720p+), all languages, updated 2026-12-26 19:00 UTC
 #EXTINF:-1 tvg-id="BOKTV.za@SD" x-categories="Music" tvg-logo="https://i.imgur.com/mcNjuuO.png" x-category="Music" tvg-language="Afrikaans" group-title="Afrikaans" height="720",BOKTV (720p) [Not 24/7]
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
 #EXTINF:-1 tvg-id="TjilTV.na@SD" x-categories="Music" tvg-logo="https://i.imgur.com/iBbawJ0.png" x-category="Music" tvg-language="Afrikaans" group-title="Afrikaans" height="720",Tjil TV (720p)
@@ -20,7 +20,7 @@ http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 #EXTINF:-1 tvg-id="Aflam.sa@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/cTLj7Yt.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="1080",Aflam (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:-1 tvg-id="AflamTV.ma@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/XqQxO9J.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="1080",Aflam TV (720p)
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/XqQxO9J.png" x-category="Movies" tvg-language="Arabic" group-title="Arabic" height="720",Aflam TV (720p)
 http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="AghaniAghaniTV.lb@SD" x-categories="Music" tvg-logo="https://i.imgur.com/o6HSfNg.png" x-category="Music" tvg-language="Arabic" group-title="Arabic" height="1084",Aghani Aghani TV (1080p)
 https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
@@ -251,7 +251,7 @@ https://stream.ottlive.co.in/nktv/index.m3u8
 #EXTINF:-1 tvg-id="PearTV.in@SD" x-categories="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png" x-category="Entertainment" tvg-language="Assamese" group-title="Assamese" height="720",Pear TV (576p)
 https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
 #EXTINF:-1 tvg-id="PragNews.in@SD" x-categories="News" tvg-logo="https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png?lock=720x540" x-category="News" tvg-language="Assamese" group-title="Assamese" height="720",Prag News (576p)
-https://hls.pragnews.com/master.m3u8
+https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="PrathamKhabar24x7.in@SD" x-categories="News" tvg-logo="https://i.imgur.com/HNsg5Px.png" x-category="News" tvg-language="Assamese" group-title="Assamese" height="1080",Pratham Khabar 24x7 (576p)
 https://livelegitpro.in/hls2/newstime/index.m3u8
 #EXTINF:-1 tvg-id="PratidinTime.in@SD" x-categories="News" tvg-logo="https://dtil.tmsimg.com/assets/s143674_ld_h15_aa.png?lock=720x540" x-category="News" tvg-language="Assamese" group-title="Assamese" height="720",Pratidin Time (576p)
@@ -350,6 +350,10 @@ https://stream.ottlive.co.in/ubangla/index.m3u8
 https://server.zillarbarta.com/zbbhakti/index.m3u8
 #EXTINF:-1 tvg-id="ZBCartoon.in@HD" x-categories="Kids;Anime & Animation" tvg-logo="https://i.imgur.com/BbFNpMr.jpeg" x-category="Kids" tvg-language="Bengali" group-title="Bengali" height="1080",ZB Cartoon (1080p)
 https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="ZBCinema.in@HD" x-categories="Classic;Movies" tvg-logo="https://i.imgur.com/kUg6WSk.jpeg" x-category="Classic" tvg-language="Bengali" group-title="Bengali" height="1080",ZB Cinema (1080p)
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+#EXTINF:-1 tvg-id="ZBMusic.in@HD" x-categories="Music" tvg-logo="https://i.imgur.com/k1nb8u1.jpeg" x-category="Music" tvg-language="Bengali" group-title="Bengali" height="1080",ZB Music (720p)
+https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" x-categories="Entertainment" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022T6DC.png?lock=720x540" x-category="Entertainment" tvg-language="Bengali" group-title="Bengali" height="720",Zee Bangla HD (720p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:-1 tvg-id="ZillarBartaNews.in@HD" x-categories="News;Classic" tvg-logo="https://i.imgur.com/6uestzY.jpeg" x-category="News" tvg-language="Bengali" group-title="Bengali" height="720",ZillarBarta News (720p)
@@ -565,8 +569,6 @@ https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="AniplusAsia.sg@SD" x-categories="Anime & Animation" tvg-logo="https://i.imgur.com/Im3MePy.png" x-category="Anime & Animation" tvg-language="English" group-title="English" height="1080",Aniplus Asia (720p) [Geo-blocked]
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
-#EXTINF:-1 tvg-id="AXN.es@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",AXN (720p)
-http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US" x-categories="Kids" tvg-logo="https://i.imgur.com/WxLHBwu.png" x-category="Kids" tvg-language="English" group-title="English" height="1080",BabyFirst (720p)
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk@MENA" x-categories="Kids" tvg-logo="https://i.imgur.com/4BDJ5FT.png" x-category="Kids" tvg-language="English" group-title="English" height="720",BabyTV MENA (720p)
@@ -649,7 +651,7 @@ https://tv.phil.rocks/live/stream.m3u8
 https://cdn.qd.je/163189/chu
 #EXTINF:-1 tvg-id="Charge.us@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/1rxmu2u.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",Charge! (1080p)
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
-#EXTINF:-1 tvg-id="ChileChannel.cl@SD" x-categories="Travel;Entertainment" tvg-logo="https://i.imgur.com/F1it6fh.png" x-category="Travel" tvg-language="English" group-title="English" height="720",Chile Channel (720p)
+#EXTINF:-1 tvg-id="ChileChannel.cl@SD" x-categories="Travel;Entertainment" tvg-logo="https://i.imgur.com/F1it6fh.png" x-category="Travel" tvg-language="English" group-title="English" height="1080",Chile Channel (720p)
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" x-categories="Devotional;Kids" tvg-logo="https://i.imgur.com/61eV77C.png" x-category="Devotional" tvg-language="English" group-title="English" height="1080",Christian Youth Channel (CYC) (1080p)
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
@@ -695,7 +697,7 @@ http://45.167.1.138:8000/play/a04i
 https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" x-categories="Sports;Cricket" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" x-category="Sports" tvg-language="English" group-title="English" height="1080",Cricket Gold (1080p)
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-#EXTINF:-1 tvg-id="CrimePlusInvestigation.us@SD" x-categories="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" x-category="Entertainment" tvg-language="English" group-title="English" height="720",Crime + Investigation (720p)
+#EXTINF:-1 tvg-id="CrimePlusInvestigation.us@SD" x-categories="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" x-category="Entertainment" tvg-language="English" group-title="English" height="1080",Crime + Investigation (720p)
 http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
 #EXTINF:-1 tvg-id="CVREnglish.in@SD" x-categories="News" tvg-logo="https://i.imgur.com/k0WTQKi.png" x-category="News" tvg-language="English" group-title="English" height="720",CVR English (576p)
 https://mumbai-edge.smartplaytv.in/CVREnglishNews/index.m3u8
@@ -947,6 +949,8 @@ http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 https://co.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="MCITelevision.co@SD" x-categories="Movies;Family;General" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" x-category="Movies" tvg-language="English" group-title="English" height="1080",MCI Televisión (1080p)
 https://video.ejeserver.com/live/mcitelevision.m3u8
+#EXTINF:-1 tvg-id="MediBizTV.in@SD" x-categories="Science;Education;News" tvg-logo="https://www.medibiztv.com/assets/logo-E76jcvP9.png" x-category="Science" tvg-language="English" group-title="English" height="720",MediBizTV (720p)
+https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVClassic.co@SD" x-categories="Music" tvg-logo="https://i.imgur.com/tLTQLnv.png" x-category="Music" tvg-language="English" group-title="English" height="1080",Memorias TV Classic (1080p)
 http://190.60.41.52:25000/play/a050/index.m3u8
 #EXTINF:-1 tvg-id="meWATCHLIVE1.sg@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/ppxUDxB.png" x-category="Entertainment" tvg-language="English" group-title="English" height="1080",meWATCH LIVE 1 (1080p)
@@ -975,7 +979,7 @@ http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 #EXTINF:-1 tvg-id="MUTV.uk@SD" x-categories="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" x-category="Sports" tvg-language="English" group-title="English" height="720",MUTV (720p)
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="NBATV.us@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" x-category="Sports" tvg-language="English" group-title="English" height="1080",NBA TV (720p)
+#EXTINF:-1 tvg-id="NBATV.us@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" x-category="Sports" tvg-language="English" group-title="English" height="720",NBA TV (720p)
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="NBATVCanada.ca@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png" x-category="Sports" tvg-language="English" group-title="English" height="1080",NBA TV Canada (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
@@ -1122,8 +1126,8 @@ https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/ZtoZQUV.png" x-category="Sports" tvg-language="English" group-title="English" height="1080",Setanta Sports+ Georgia (1080p)
 http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 tvg-id="Showtime2.us@East" x-categories="Movies;Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",Showtime 2 (480p)
-http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/CLyGvZZ.png" x-category="Movies" tvg-language="English" group-title="English" height="720",Showtime Showcase (480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 #EXTINF:-1 tvg-id="SkwadPlay.us@SD" x-categories="Kids" tvg-logo="https://i.imgur.com/cP56PrG.png" x-category="Kids" tvg-language="English" group-title="English" height="1080",SKWAD (1080p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
 #EXTINF:-1 tvg-id="SkyKids.uk@SD" x-categories="Kids" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png" x-category="Kids" tvg-language="English" group-title="English" height="1080",Sky Kids (720p)
@@ -1158,6 +1162,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-id="StarzComedy.us@East" x-categories="Comedy" tvg-logo="https://i.imgur.com/JpKvjZe.png" x-category="Comedy" tvg-language="English" group-title="English" height="1080",Starz Comedy (1080p)
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-id="StarzEdge.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/MvH3Cz2.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",Starz Edge (480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
 #EXTINF:-1 tvg-id="StarzEncore.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/5ieoKO1.png" x-category="Movies" tvg-language="English" group-title="English" height="1080",Starz Encore (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" x-categories="Kids" tvg-logo="https://i.imgur.com/eE9FzEP.png" x-category="Kids" tvg-language="English" group-title="English" height="1080",Starz Kids & Family (1080p)
@@ -1240,8 +1246,6 @@ https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="TVSBowlingNetwork.us@SD" x-categories="Sports" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg" x-category="Sports" tvg-language="English" group-title="English" height="720",TVS Bowling Network (720p)
 https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
-#EXTINF:-1 tvg-id="TVSBoxing.us@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/30ZoF75.png" x-category="Sports" tvg-language="English" group-title="English" height="720",TVS Boxing (360p)
-https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
 #EXTINF:-1 tvg-id="TVSClassicSports.us@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/auR0Mi6.png" x-category="Sports" tvg-language="English" group-title="English" height="720",TVS Classic Sports (360p)
 https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
 #EXTINF:-1 tvg-id="TVSComedyNetwork.us@SD" x-categories="Comedy" tvg-logo="https://i.imgur.com/rXORbti.png" x-category="Comedy" tvg-language="English" group-title="English" height="720",TVS Comedy Network (720p)
@@ -1254,8 +1258,6 @@ https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
 #EXTINF:-1 tvg-id="TVSSportsBureau.us@SD" x-categories="Sports" x-category="Sports" tvg-language="English" group-title="English" height="720",TVS Sports Bureau (720p)
 https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
-#EXTINF:-1 tvg-id="TVSVintageNetwork.us@SD" x-categories="Entertainment" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-vintage-network.jpg" x-category="Entertainment" tvg-language="English" group-title="English" height="720",TVS Vintage Network (360p)
-https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
 #EXTINF:-1 tvg-id="TVSWomenSports.us@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/8hC4PfF.png" x-category="Sports" tvg-language="English" group-title="English" height="720",TVS Women Sports (720p)
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-id="Unbeaten.us@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/LmkNt3v.png" x-category="Sports" tvg-language="English" group-title="English" height="1080",Unbeaten (1080p) [Geo-blocked]
@@ -1286,15 +1288,6 @@ https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
 https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="VH1.us@East" x-categories="Music" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png" x-category="Music" tvg-language="English" group-title="English" height="1080",VH1 (1080p)
 http://23.237.104.106:8080/USA_VH1/index.m3u8
-#EXTINF:-1 tvg-id="ViasatKino.ua@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" x-category="Movies" tvg-language="English" group-title="English" height="1080",Viasat Kino
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_kino
-#EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" x-category="Movies" tvg-language="English" group-title="English" height="1080",Viasat Kino Action
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" x-categories="Movies;Comedy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" x-category="Movies" tvg-language="English" group-title="English" height="1080",Viasat Kino Comedy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="VideoMixTV.us@SD" x-categories="Music" tvg-logo="https://i.imgur.com/nyLrIPP.png" x-category="Music" tvg-language="English" group-title="English" height="1080",Video Mix TV (1080p)
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 #EXTINF:-1 tvg-id="VyasChannel.in@SD" x-categories="Education" tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg" x-category="Education" tvg-language="English" group-title="English" height="1080",Vyas NIC (576p)
@@ -1368,7 +1361,7 @@ https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr@SD" x-categories="Anime & Animation" tvg-logo="https://i.imgur.com/HQZQyWt.png" x-category="Anime & Animation" tvg-language="French" group-title="French" height="720",ADN TV+ (720p)
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
-#EXTINF:-1 tvg-id="AflamTV.ma@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/XqQxO9J.png" x-category="Movies" tvg-language="French" group-title="French" height="1080",Aflam TV (720p)
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/XqQxO9J.png" x-category="Movies" tvg-language="French" group-title="French" height="720",Aflam TV (720p)
 http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="Africa24Sport.fr@SD" x-categories="News;Sports" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" x-category="News" tvg-language="French" group-title="French" height="1080",Africa 24 Sport (1080p)
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
@@ -1425,7 +1418,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@France" x-categories="Sports" tvg-logo="https://i.imgur.com/f56dHgR.png" x-category="Sports" tvg-language="French" group-title="French" height="1080",Eurosport 2 (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="EVITV.cd@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/fBc9JSM.png" x-category="Entertainment" tvg-language="French" group-title="French" height="1080",EVI TV (720p)
+#EXTINF:-1 tvg-id="EVITV.cd@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/fBc9JSM.png" x-category="Entertainment" tvg-language="French" group-title="French" height="720",EVI TV (720p)
 https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@French" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" x-category="Sports" tvg-language="French" group-title="French" height="720",FIFA+ French (720p)
 https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
@@ -1638,8 +1631,6 @@ https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8
 https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8
 #EXTINF:-1 tvg-id="ValamTV.in@SD" x-categories="Devotional" tvg-logo="https://papaji.freetvindia.com/media/channels/Valam_TV.png" x-category="Devotional" tvg-language="Gujarati" group-title="Gujarati" height="720",Valam TV (720p)
 http://cabletv.valamtv.in/hls/stream0.m3u8
-#EXTINF:-1 tvg-id="ValamTVDayro.in@SD" x-categories="Devotional" tvg-logo="https://papaji.freetvindia.com/media/channels/Valam_Dayro.png" x-category="Devotional" tvg-language="Gujarati" group-title="Gujarati" height="720",Valam TV Dayro (576p)
-https://samitaorigin.tangotv.in/VALAMDAIRO/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="VTVNews.in@SD" x-categories="News" tvg-logo="https://i.imgur.com/Ni8pZLF.png" x-category="News" tvg-language="Gujarati" group-title="Gujarati" height="1080",VTV News (1080p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8
 #EXTINF:-1 tvg-id="Zee24Kalak.in@SD" x-categories="News" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540" x-category="News" tvg-language="Gujarati" group-title="Gujarati" height="720",Zee 24 Kalak (720p)
@@ -2352,8 +2343,10 @@ http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
 #EXTINF:-1 tvg-id="SkySportUno.it@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" x-category="Sports" tvg-language="Italian" group-title="Italian" height="1080",Sky Sport Uno (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/0CJGGgd.png" x-category="Sports" tvg-language="Italian" group-title="Italian" height="1080",Sportitalia (1080p)
+https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/hu56Ya5.png" x-category="Sports" tvg-language="Italian" group-title="Italian" height="1080",Sportitalia Solocalcio (1080p)
-https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTV.it@SD" x-categories="General;Shows & Series" tvg-logo="https://i.imgur.com/hxF3yhw.png" x-category="General" tvg-language="Italian" group-title="Italian" height="720",Super TV (720p)
 http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
 #EXTINF:-1 tvg-id="Super.it@SD" x-categories="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Super%21_logo_2015.svg" x-category="Kids" tvg-language="Italian" group-title="Italian" height="720",Super! (720p)
@@ -2639,10 +2632,14 @@ https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="AlloCine.cm@SD" x-categories="Movies" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg" x-category="Movies" tvg-language="Other" group-title="Other" height="1080",Allo Cine (1080p)
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
+#EXTINF:-1 tvg-id="AlternaTV.ar@HD" x-categories="Music;Culture;Entertainment;Documentary;Movies;General" tvg-logo="https://tv.alterna.ar/alternatv.png" x-category="Music" tvg-language="Other" group-title="Other" height="720",Alterna TV (720p) [Not 24/7]
+https://tv.alterna.ar/live.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Panregional" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="Other" group-title="Other" height="1080",AXN Latin America (1080p)
 http://15.204.246.24:8080/AXNHD/index.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz@HD" x-categories="Kids" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" x-category="Kids" tvg-language="Other" group-title="Other" height="1080",Balapan HD (1080p)
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:-1 tvg-id="BalapanInternational.kz@SD" x-categories="Kids" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png" x-category="Kids" tvg-language="Other" group-title="Other" height="1080",Balapan International (1080p)
+https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-id="BPXTVRadio.us@SD" x-categories="Music" tvg-logo="https://i.imgur.com/86VXni8.jpeg" x-category="Music" tvg-language="Other" group-title="Other" height="720",BPX TV Radio (720p)
 https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
 #EXTINF:-1 tvg-id="BujaTV.bi@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/uUTyqNO.png" x-category="Entertainment" tvg-language="Other" group-title="Other" height="1080",Buja TV (1080p)
@@ -2695,6 +2692,8 @@ https://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8
 http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-id="MedMuzik.tr@SD" x-categories="Music" tvg-logo="https://i.imgur.com/gtUFmCD.png" x-category="Music" tvg-language="Other" group-title="Other" height="1080",Med Muzik (1080p)
 http://54.36.110.140/live3/live3.m3u8
+#EXTINF:-1 tvg-id="MediaTodayNewsHD.in@SD" x-categories="Entertainment" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10" x-category="Entertainment" tvg-language="Other" group-title="Other" height="1080",Media Today News HD (1080p)
+https://live.skystream.in/live/mediatday/index.m3u8
 #EXTINF:-1 tvg-id="MNPlus.mn@SD" x-categories="Movies" tvg-logo="https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg" x-category="Movies" tvg-language="Other" group-title="Other" height="720",MN+ (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8
@@ -2704,8 +2703,6 @@ https://live.mnb.mn/hls/mnb_sport.stream.m3u8
 https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
 #EXTINF:-1 tvg-id="MrBeanLiveAction.uk@English" x-categories="Comedy;Kids" tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png" x-category="Comedy" tvg-language="Other" group-title="Other" height="1080",Mr Bean Live Action (1080p)
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="MRTVEntertainment.mm@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/c9q6oT0.png" x-category="Entertainment" tvg-language="Other" group-title="Other" height="1080",MRTV Entertainment
-https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
 #EXTINF:-1 tvg-id="MWDVariety.mm@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/wb3Ku8X.png" x-category="Entertainment" tvg-language="Other" group-title="Other" height="720",MWD Variety (720p) [Not 24/7]
 http://203.81.84.130/hls/mwd_variety/index.m3u8
 #EXTINF:-1 tvg-name="N Sports" tvg-logo="https://i.imgur.com/EzODUBO.png" tvg-id="ONTV.mn" tvg-chno="21" tvg-country="MN" x-categories="General;Sports" x-category="General" tvg-language="Other" group-title="Other" height="720",N Sports
@@ -2742,12 +2739,6 @@ https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/p
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
 #EXTINF:-1 tvg-id="VatiLao.la@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/NwxXABV.png" x-category="Entertainment" tvg-language="Other" group-title="Other" height="720",Vati Lao TV (720p)
 https://livefta.malimarcdn.com/ftaedge00/vatilaotv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" x-category="Movies" tvg-language="Other" group-title="Other" height="1080",Viasat Kino Action
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" x-categories="Movies;Comedy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" x-category="Movies" tvg-language="Other" group-title="Other" height="1080",Viasat Kino Comedy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="X1027FM.aw@SD" x-categories="Music" tvg-logo="https://i.imgur.com/28b810Y.png" x-category="Music" tvg-language="Other" group-title="Other" height="720",X 102.7 FM (720p)
 https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8
 #EXTINF:-1 tvg-id="4UTV.tr@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/PexhKwp.png" x-category="Entertainment" tvg-language="Persian" group-title="Persian" height="720",4U TV (720p)
@@ -2806,7 +2797,7 @@ http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8
 http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="720",FILMBOX+ Comedy (576p)
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="1080",FILMBOX+ Emotion (720p)
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="720",FILMBOX+ Emotion (720p)
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Poland" x-categories="Movies" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" x-category="Movies" tvg-language="Polish" group-title="Polish" height="1080",FILMBOX+ Hits (1080p)
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
@@ -2833,9 +2824,14 @@ https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportugue
 #EXTINF:-1 tvg-id="AWTV.br@HD" x-categories="Classic;Shows & Series" tvg-logo="https://i.imgur.com/2tdMyef.png" x-category="Classic" tvg-language="Portuguese" group-title="Portuguese" height="1080",AWTV (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://awtv.com.br
 https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AXN.br@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="Portuguese" group-title="Portuguese" height="720",AXN (720p)
+http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-id="AXNMovies.pt@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/tJQckal.png" x-category="Movies" tvg-language="Portuguese" group-title="Portuguese" height="720",AXN Movies (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.us@Portugal" x-categories="Entertainment" tvg-logo="https://i.imgur.com/47IKxmt.png" x-category="Entertainment" tvg-language="Portuguese" group-title="Portuguese" height="1080",AXN White Portugal (480p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://50.7.120.34:8080/AXN_WHITE/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US" x-categories="Kids" tvg-logo="https://i.imgur.com/WxLHBwu.png" x-category="Kids" tvg-language="Portuguese" group-title="Portuguese" height="1080",BabyFirst (720p)
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/EuPvzJe.png" x-category="Sports" tvg-language="Portuguese" group-title="Portuguese" height="720",Band Sports (720p)
@@ -2890,7 +2886,9 @@ https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 tvg-id="ReinoInfantil.mz@SD" x-categories="Kids" tvg-logo="https://i.imgur.com/oAygpDw.png" x-category="Kids" tvg-language="Portuguese" group-title="Portuguese" height="1080",Reino Infantil (1080p)
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
-#EXTINF:-1 tvg-id="SonyMovies.br@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" x-category="Movies" tvg-language="Portuguese" group-title="Portuguese" height="1080",Sony Movies (720p)
+#EXTINF:-1 tvg-id="RFPtv.pt@SD" x-categories="Music" tvg-logo="https://i.imgur.com/I60nQuR.png" x-category="Music" tvg-language="Portuguese" group-title="Portuguese" height="1080",RFPtv (360p)
+https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyMovies.br@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" x-category="Movies" tvg-language="Portuguese" group-title="Portuguese" height="720",Sony Movies (720p)
 http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" x-categories="Movies" tvg-logo="https://i.imgur.com/BHYWG0h.png" x-category="Movies" tvg-language="Portuguese" group-title="Portuguese" height="1080",Telecine Action (1080p)
 http://46.151.196.223:14326
@@ -3039,8 +3037,6 @@ https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" x-categories="Sports" tvg-logo="https://i.imgur.com/KWDUi3v.png" x-category="Sports" tvg-language="Romanian" group-title="Romanian" height="1080",Digi Sport 2 HD (1080i)
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport3.ro@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/T1ci5UK.png" x-category="Sports" tvg-language="Romanian" group-title="Romanian" height="1080",Digi Sport 3 (576i)
-http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/Knj9I6f.png" x-category="Sports" tvg-language="Romanian" group-title="Romanian" height="1080",Digi Sport 4 (1080i)
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
 #EXTINF:-1 tvg-id="FavoritTV2.ro@SD" x-categories="Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305" x-category="Music" tvg-language="Romanian" group-title="Romanian" height="1080",Favorit TV2 (1080i)
@@ -3144,6 +3140,8 @@ https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Muzhskoy.ru@HD" x-categories="Movies" tvg-logo="https://i.imgur.com/xyztpBf.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="1080",Muzhskoy HD (1080p)
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 tvg-id="Nevskiy.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian" height="1080",Nevskiy (1080p)
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 #EXTINF:-1 tvg-id="Perviyotdel.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/perv_otdel_llive.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian" height="1080",Perviy otdel (1080p)
 https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
 #EXTINF:-1 tvg-id="Pes.ru@SD" x-categories="Shows & Series" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg" x-category="Shows & Series" tvg-language="Russian" group-title="Russian" height="1080",Pes (1080p)
@@ -3184,15 +3182,6 @@ https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=20
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTINF:-1 tvg-id="U.ru@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/KDZvt0Q.png" x-category="Entertainment" tvg-language="Russian" group-title="Russian" height="720",U (720p)
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:-1 tvg-id="ViasatKino.ua@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" x-category="Movies" tvg-language="Russian" group-title="Russian" height="1080",Viasat Kino
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_kino
-#EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" x-category="Movies" tvg-language="Russian" group-title="Russian" height="1080",Viasat Kino Action
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" x-categories="Movies;Comedy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" x-category="Movies" tvg-language="Russian" group-title="Russian" height="1080",Viasat Kino Comedy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="vijuTV1000action.ru@HD" x-categories="Movies" tvg-logo="https://i.imgur.com/TMmyuzh.png" x-category="Movies" tvg-language="Russian" group-title="Russian" height="1080",viju TV1000 action HD (1080p)
 http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 tvg-id="VIVARussia.ru@SD" x-categories="Music" tvg-logo="https://i.imgur.com/OFhQQCD.png" x-category="Music" tvg-language="Russian" group-title="Russian" height="1080",VIVA Russia (1080p)
@@ -3248,6 +3237,8 @@ https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
 #EXTINF:-1 tvg-id="AELatinAmerica.us@Panregional" x-categories="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="1080",A&E Latin America (1080p)
 http://38.250.174.39:8199/play/a012/index.m3u8
+#EXTINF:-1 tvg-id="AbejalesTV.ve@HD" x-categories="Entertainment" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="720",AbejalesTV (720p)
+https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ActivaTV.es@SD" x-categories="Music" tvg-logo="https://i.imgur.com/VCUZKiw.png" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="720",Activa TV (720p)
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
 #EXTINF:-1 tvg-id="AguacateTV.ve@SD" x-categories="Entertainment" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="1080",Aguacate TV (1080p)
@@ -3282,8 +3273,6 @@ http://45.5.117.57:8999/play/a0gk/index.m3u8
 https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-id="AVIRewind.us@SD" x-categories="Movies" tvg-logo="https://zplay.cl/LogosV2/AVIREWINDS_NEW.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",AVI Rewind (1080p)
 http://45.70.201.81:8000/play/a010/index.m3u8
-#EXTINF:-1 tvg-id="AXN.es@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",AXN (720p)
-http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",AXN Latin America Andes (1080p)
 http://38.250.174.39:8199/play/a03e/index.m3u8
 #EXTINF:-1 tvg-id="AzCorazon.mx@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/KIpSdQC.png" x-category="Shows & Series" tvg-language="Spanish" group-title="Spanish" height="720",Az Corazon (720p)
@@ -3300,6 +3289,8 @@ http://138.121.15.230:9002/BABY-TV/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx@SD" x-categories="Music" tvg-logo="https://i.imgur.com/4DfnOTA.png" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="1080",Bandamax (1080p)
 http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 tvg-id="Bellavision.do@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/XqQ3kCs.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="1080",Bellavision (1080p) [Not 24/7]
+https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BicolorPlus.pe@SD" x-categories="Sports" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="1080",Bicolor+ (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD" x-categories="Sports" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" x-category="Sports" tvg-language="Spanish" group-title="Spanish" height="1080",Bicolor+ Premium 2 (720p)
@@ -3344,7 +3335,7 @@ https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="Chikitoonz.pe@SD" x-categories="Kids" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" x-category="Kids" tvg-language="Spanish" group-title="Spanish" height="1080",Chikitoonz (1080p)
 http://45.70.201.81:8000/play/a00p/index.m3u8
-#EXTINF:-1 tvg-id="ChileChannel.cl@SD" x-categories="Travel;Entertainment" tvg-logo="https://i.imgur.com/F1it6fh.png" x-category="Travel" tvg-language="Spanish" group-title="Spanish" height="720",Chile Channel (720p)
+#EXTINF:-1 tvg-id="ChileChannel.cl@SD" x-categories="Travel;Entertainment" tvg-logo="https://i.imgur.com/F1it6fh.png" x-category="Travel" tvg-language="Spanish" group-title="Spanish" height="1080",Chile Channel (720p)
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 tvg-id="ChinolaTV.do@SD" x-categories="Kids" tvg-logo="https://i.imgur.com/ybud4dI.png" x-category="Kids" tvg-language="Spanish" group-title="Spanish" height="1080",Chinola TV (1080p) [Not 24/7]
 https://streamtv.wnetwork.app/chinolatv.m3u8
@@ -3453,6 +3444,8 @@ https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" x-categories="Music" tvg-logo="https://i.imgur.com/tnFZY5O.png" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="720",Ecua Stereo Radio TV (720p)
 https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
+#EXTINF:-1 tvg-id="EDNTV.hn@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/5fPsYTz.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="1080",EDN TV (1080p) [Not 24/7]
+https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanalFeliz.cl@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/UlmYraS.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="720",El Canal Feliz (720p)
 http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8
 #EXTINF:-1 tvg-id="ElChavoTV.mx@HD" x-categories="Kids" tvg-logo="https://gia.tv/streams/pptv/211465.png" x-category="Kids" tvg-language="Spanish" group-title="Spanish" height="720",El Chavo TV (720p)
@@ -3521,6 +3514,8 @@ http://186.33.57.100:8000/play/a179/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" x-categories="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="1080",FX Latin America (1080p)
 http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 tvg-id="GalacticaTV.pe@SD" x-categories="Music" tvg-logo="https://i.imgur.com/byL1zCV.jpeg" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="720",Galactica TV
+https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
 #EXTINF:-1 tvg-id="GenialTV.cl@SD" x-categories="Music" tvg-logo="https://i.imgur.com/uBC8e96.png" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="720",Genial TV (720p)
 https://v1.tustreaming.cl/genialtv/index.m3u8
 #EXTINF:-1 tvg-id="GiTelevision.do@SD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/br9TNG8.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="720",Gi Television (720p) [Not 24/7]
@@ -3544,7 +3539,7 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 http://15.204.246.24:8080/HBOPOPHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",HBO+ Latin America (720p) [Geo-blocked]
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
-#EXTINF:-1 tvg-id="Historia.es@HD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/VUy8xIG.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="720",Historia HD (576p)
+#EXTINF:-1 tvg-id="Historia.es@HD" x-categories="Entertainment" tvg-logo="https://i.imgur.com/VUy8xIG.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="1080",Historia HD (576p)
 http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
 #EXTINF:-1 tvg-id="HTV.us@SD" x-categories="Music" tvg-logo="https://i.imgur.com/NlKFNHS.png" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="1080",HTV (1080p)
 http://190.121.140.222:8081/HTV/index.m3u8
@@ -3871,6 +3866,8 @@ http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-id="StarzComedy.us@East" x-categories="Comedy" tvg-logo="https://i.imgur.com/JpKvjZe.png" x-category="Comedy" tvg-language="Spanish" group-title="Spanish" height="1080",Starz Comedy (1080p)
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-id="StarzEdge.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/MvH3Cz2.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Starz Edge (480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
 #EXTINF:-1 tvg-id="StarzEncore.us@East" x-categories="Movies" tvg-logo="https://i.imgur.com/5ieoKO1.png" x-category="Movies" tvg-language="Spanish" group-title="Spanish" height="1080",Starz Encore (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" x-categories="Kids" tvg-logo="https://i.imgur.com/eE9FzEP.png" x-category="Kids" tvg-language="Spanish" group-title="Spanish" height="1080",Starz Kids & Family (1080p)
@@ -3983,6 +3980,8 @@ http://186.148.196.100:8000/play/a02z
 https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 #EXTINF:-1 tvg-id="VePlus.ve@Venezuela" x-categories="Entertainment" tvg-logo="https://i.imgur.com/uc3zqcP.png" x-category="Entertainment" tvg-language="Spanish" group-title="Spanish" height="720",Ve Plus (720p)
 http://186.148.196.100:8000/play/a01d
+#EXTINF:-1 tvg-id="VenusMedia.py@SD" x-categories="Music" tvg-logo="https://i.imgur.com/XwmUbfp.png" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="1080",Venus Media (1080p)
+https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 #EXTINF:-1 tvg-id="VideoTourChannel.cr@SD" x-categories="Music" tvg-logo="https://i.imgur.com/zEi8eMC.png" x-category="Music" tvg-language="Spanish" group-title="Spanish" height="1080",Video Tour Channel (1080p)
 https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
 #EXTINF:-1 tvg-id="VinTV.es@SD" x-categories="Shows & Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png" x-category="Shows & Series" tvg-language="Spanish" group-title="Spanish" height="720",VinTV (720p)
@@ -4037,7 +4036,7 @@ http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
 #EXTINF:-1 tvg-id="TV4Hockey.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/GZ0rLfa.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="720",TV4 Hockey (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
-#EXTINF:-1 tvg-id="TV4Motor.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/IWEOuwZ.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="1080",TV4 Motor (720p)
+#EXTINF:-1 tvg-id="TV4Motor.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/IWEOuwZ.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="720",TV4 Motor (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
 #EXTINF:-1 tvg-id="TV4SportLive1.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/rveZPpn.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="1080",TV4 Sport Live 1 (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
@@ -4047,7 +4046,7 @@ http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
 #EXTINF:-1 tvg-id="TV4SportLive4.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/KBHOg6D.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="720",TV4 Sport Live 4 (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
-#EXTINF:-1 tvg-id="TV4Sportkanalen.se@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="1080",TV4 Sportkanalen (720p)
+#EXTINF:-1 tvg-id="TV4Sportkanalen.se@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="720",TV4 Sportkanalen (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
 #EXTINF:-1 tvg-id="TV4Tennis.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/ZW4rCG1.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="1080",TV4 Tennis (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
@@ -4055,8 +4054,6 @@ http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 #EXTINF:-1 tvg-id="VSeries.se@SD" x-categories="Shows & Series" tvg-logo="https://i.imgur.com/lAw6MgO.png" x-category="Shows & Series" tvg-language="Swedish" group-title="Swedish" height="1080",V Series (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
-#EXTINF:-1 tvg-id="VSportGolf.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/r3XbOmM.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="1080",V Sport Golf (540p)
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 #EXTINF:-1 tvg-id="VSportMotor.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/nNPkqrD.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="1080",V Sport Motor (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
 #EXTINF:-1 tvg-id="VSportVinter.se@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/1vtjktv.png" x-category="Sports" tvg-language="Swedish" group-title="Swedish" height="1080",V Sport Vinter (1080p)
@@ -4448,14 +4445,28 @@ http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-id="DongNaiTV2.vn@SD" x-categories="Sports;Entertainment" tvg-logo="https://i.imgur.com/tNKPSkO.png" x-category="Sports" tvg-language="Vietnamese" group-title="Vietnamese" height="720",Dong Nai TV 2 (720p)
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
+#EXTINF:-1 tvg-id="HTVSports.vn@SD" x-categories="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png" x-category="Sports" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",HTV Sports (1080p)
+https://dethich.pw/htvthethao/index.m3u8
+#EXTINF:-1 tvg-id="HTV2.vn@HD" x-categories="Entertainment;General" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png" x-category="Entertainment" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",HTV2 (720p)
+https://dethich.pw/htv2/index.m3u8
+#EXTINF:-1 tvg-id="HTV3.vn@SD" x-categories="Shows & Series;Entertainment;General" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",HTV3 (720p)
+https://dethich.pw/htv3/index.m3u8
+#EXTINF:-1 tvg-id="HTVCMovies.vn@SD" x-categories="Shows & Series;Movies" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",HTVC Movies (720p)
+https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 tvg-id="MusicBox.vn@SD" x-categories="Music" tvg-logo="https://i.ibb.co/cSHpm7qf/Music-Box.webp" x-category="Music" tvg-language="Vietnamese" group-title="Vietnamese" height="720",Music Box SD (720p)
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 #EXTINF:-1 tvg-id="ONBiBi.vn@SD" x-categories="Kids" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" x-category="Kids" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",ON BiBi (1080p)
 http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
+#EXTINF:-1 tvg-id="ONGolf.vn@SD" x-categories="Sports" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png" x-category="Sports" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",ON Golf (1080p)
+https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel
+#EXTINF:-1 tvg-id="ONPhimViet.vn@SD" x-categories="Shows & Series" tvg-logo="https://i.ibb.co/Swvp1vwM/IMG-2525.jpg" x-category="Shows & Series" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",ON Phim Viet (1080p)
+https://vmttv.dpdns.org/tv360?id=175
 #EXTINF:-1 tvg-id="ONSports.vn@HD" x-categories="Sports" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports%20HD.png" x-category="Sports" tvg-language="Vietnamese" group-title="Vietnamese" height="720",ON Sports HD (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" x-categories="Entertainment;Sports" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png" x-category="Entertainment" tvg-language="Vietnamese" group-title="Vietnamese" height="720",ON Sports+ (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+#EXTINF:-1 tvg-id="ONVFamily.vn@SD" x-categories="Entertainment;Family" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab20%20-%20ON%20VFamily.png" x-category="Entertainment" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",ON V Family (480p)
+https://vmttv.dpdns.org/tv360?id=187
 #EXTINF:-1 tvg-id="ONVieDramas.vn@SD" x-categories="Entertainment" tvg-logo="https://i.ibb.co/VptvgFVx/IMG-2530.webp" x-category="Entertainment" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",ON Vie Dramas (1080p)
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
 #EXTINF:-1 tvg-id="ONVieGiaiTri.vn@HD" x-categories="Entertainment" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab1%20-%20ON%20Vie%20GI%E1%BA%A2I%20TR%C3%8D.png" x-category="Entertainment" tvg-language="Vietnamese" group-title="Vietnamese" height="1080",ON Vie Giai Tri (1080i)
