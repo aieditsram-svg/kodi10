@@ -1,5 +1,5 @@
 #EXTM3U
-# Working Bulgarian channels, updated 2026-12-25 21:37 UTC
+# Working Bulgarian channels, updated 2026-12-26 01:40 UTC
 #EXTINF:-1 tvg-id="AMCEurope.uk@Bulgary" x-categories="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",AMC Europe Bulgary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://212.70.131.37:8000/play/a05k
@@ -37,6 +37,8 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="Diema.bg@SD" x-categories="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656" x-category="Movies" tvg-language="Bulgarian" group-title="Bulgarian",Diema
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a045
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" x-categories="Sports" tvg-logo="https://i.imgur.com/NFsWTVp.png" x-category="Sports" tvg-language="Bulgarian" group-title="Bulgarian" height="1080",Diema Sport (1080p)
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg@SD" x-categories="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" x-category="Entertainment" tvg-language="Bulgarian" group-title="Bulgarian",Discovery Channel
 http://213.91.179.28:8000/play/a044
 #EXTINF:-1 tvg-id="DisneyChannel.bg@SD" x-categories="Kids" tvg-logo="https://i.imgur.com/UxrAiAe.png" x-category="Kids" tvg-language="Bulgarian" group-title="Bulgarian",Disney Channel
@@ -89,6 +91,8 @@ http://87.120.179.187:8000/play/a00x
 #EXTINF:-1 tvg-id="Nickelodeon.bg@SD" x-categories="Kids" tvg-logo="https://i.imgur.com/E84jnP8.png" x-category="Kids" tvg-language="Bulgarian" group-title="Bulgarian",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a056
+#EXTINF:-1 tvg-id="Nickelodeon.bg@SD" x-categories="Kids" tvg-logo="https://i.imgur.com/E84jnP8.png" x-category="Kids" tvg-language="Bulgarian" group-title="Bulgarian" height="576",Nickelodeon
+http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="RING.bg@SD" x-categories="Kids" x-category="Kids" tvg-language="Bulgarian" group-title="Bulgarian",RING
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a06e
